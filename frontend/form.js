@@ -1,57 +1,73 @@
-// form.js
+// formController.js
 
 document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("taxForm");
   const messageBox = document.getElementById("message");
 
   form.addEventListener("submit", async (e) => {
-    e.preventDefault(); // prevenim reîncărcarea paginii
+    e.preventDefault();
 
-    // ✅ Verificăm dacă formularul e valid
-    if (!valideazaFormular()) {
+    const tipPersoana = document.getElementById("tipPersoana").value;
+    
+    // Simple validation first
+    if (!tipPersoana) {
+      messageBox.textContent = "Selectați tipul persoanei!";
+      messageBox.classList.add("error");
       return;
     }
 
-    // 🔹 Colectăm datele
     const data = {
-      nume: document.getElementById("nume").value.trim(),
-      cnp: document.getElementById("cnp").value.trim(),
-      suma: parseFloat(document.getElementById("suma").value),
-      tva: parseFloat(document.getElementById("tva").value),
-      total: parseFloat(document.getElementById("total").value),
+      tipPersoana,
+      email: document.getElementById("email").value.trim(),
+      telefon: document.getElementById("telefon").value.trim(),
+      adresa: document.getElementById("adresa").value.trim(),
+      tipPlata: document.getElementById("tipPlata").value,
+      anFiscal: document.getElementById("anFiscal").value,
+      suma: parseFloat(document.getElementById("suma").value) || 0,
+      tva: parseFloat(document.getElementById("tva").value) || 0,
+      total: parseFloat(document.getElementById("total").value) || 0
     };
 
-    // 🔹 Afișăm mesaj de încărcare
-    messageBox.textContent = "Se trimit datele...";
-    messageBox.classList.remove("error");
-    messageBox.classList.add("success");
+    // Add person-specific fields
+    if (tipPersoana === "fizica") {
+      data.nume = document.getElementById("nume").value.trim();
+      data.cnp = document.getElementById("cnp").value.trim();
+    } else {
+      data.nume = document.getElementById("denumire").value.trim();
+      data.cui = document.getElementById("cui").value.trim();
+      data.nrRegCom = document.getElementById("nrRegCom").value.trim();
+    }
 
     try {
-      // 🔹 Trimitem datele către backend
+      messageBox.textContent = "Se trimit datele...";
+      messageBox.classList.remove("error");
+      messageBox.classList.add("success");
+
+      console.log("Sending data:", data);
+
       const response = await fetch("http://localhost:3000/api/formular", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
+        headers: { 
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(data)
       });
 
       const result = await response.json();
 
       if (response.ok) {
-        messageBox.textContent = "Datele au fost trimise cu succes! 🎉";
-
-        // Salvăm datele local pentru afișarea în submit.html
         localStorage.setItem("formularData", JSON.stringify(data));
-
-        // Redirecționăm către pagina de confirmare
+        messageBox.textContent = "Datele au fost trimise cu succes! 🎉";
+        
         setTimeout(() => {
           window.location.href = "submit.html";
         }, 1500);
       } else {
-        throw new Error(result.message || "Eroare la trimiterea datelor!");
+        throw new Error(result.message || "Eroare la trimitere!");
       }
     } catch (err) {
-      console.error(err);
-      messageBox.textContent = "Eroare la trimiterea formularului. Verificați conexiunea!";
+      console.error("Error:", err);
+      messageBox.textContent = `Eroare: ${err.message}`;
       messageBox.classList.add("error");
       messageBox.classList.remove("success");
     }

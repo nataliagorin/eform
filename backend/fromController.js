@@ -1,9 +1,9 @@
 // controllers/formController.js
 const path = require('path');
 const fs = require('fs');
-const pdfGenerator = require('../utils/pdfGenerator');
-const xmlGenerator = require('../utils/xmlGenerator');
-const db = require('../models/database');
+const pdfGenerator = require('./pdfGenerator');
+const xmlGenerator = require('./xmlGenerator');
+const db = require('./database');
 
 const uploadsDir = path.join(__dirname, '..', 'uploads');
 if (!fs.existsSync(uploadsDir)) {

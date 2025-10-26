@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<formular>
+  <tipPersoana>juridica</tipPersoana>
+  <detaliiPlata>
+    <tipPlata>impozit_cladire</tipPlata>
+    <anFiscal>2024</anFiscal>
+    <suma>234.00</suma>
+    <tva>19.00</tva>
+    <total>278.46</total>
+  </detaliiPlata>
+  <contact>
+    <email>dadsadasd@gmail.com</email>
+    <telefon>0788992200</telefon>
+    <adresa>str</adresa>
+  </contact>
+  <persoanaJuridica>
+    <denumire>sdasdad</denumire>
+    <cui>dadadadda</cui>
+    <nrRegCom>j40/000/000</nrRegCom>
+  </persoanaJuridica>
+</formular>

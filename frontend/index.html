@@ -1,39 +1,142 @@
 <!DOCTYPE html>
-<html lang="ro">
+<html lang="ro" class="h-full bg-gray-50">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Formular Electronic - Plata Taxe</title>
-  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-  <div class="container">
-    <h1>Formular Electronic - Plata Taxe</h1>
+<body class="h-full">
+  <div class="min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-md w-full space-y-8 bg-white p-8 rounded-xl shadow-lg">
+      <div>
+        <h1 class="mt-6 text-center text-3xl font-extrabold text-gray-900">
+          Formular Electronic - Plata Taxe
+        </h1>
+      </div>
 
-    <form id="taxForm">
-      <label for="nume">Nume complet:</label>
-      <input type="text" id="nume" name="nume" required />
+      <form id="taxForm" class="mt-8 space-y-6">
+        <div class="rounded-md space-y-4">
+          <div>
+            <label for="tipPersoana" class="block text-sm font-medium text-gray-700">Tip Persoană</label>
+            <select id="tipPersoana" name="tipPersoana" required
+                    class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+              <option value="">Selectați tipul persoanei</option>
+              <option value="fizica">Persoană Fizică</option>
+              <option value="juridica">Persoană Juridică</option>
+            </select>
+          </div>
 
-      <label for="cnp">CNP:</label>
-      <input type="text" id="cnp" name="cnp" maxlength="13" required />
+          <!-- Câmpuri pentru Persoană Fizică -->
+          <div id="campuriFizica">
+            <div>
+              <label for="nume" class="block text-sm font-medium text-gray-700">Nume și Prenume</label>
+              <input type="text" id="nume" name="nume" required 
+                     class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" />
+            </div>
 
-      <label for="suma">Suma (lei):</label>
-      <input type="number" id="suma" name="suma" step="0.01" required />
+            <div>
+              <label for="cnp" class="block text-sm font-medium text-gray-700">CNP</label>
+              <input type="text" id="cnp" name="cnp" maxlength="13" required 
+                     class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" />
+            </div>
+          </div>
 
-      <label for="tva">TVA (%):</label>
-      <input type="number" id="tva" name="tva" value="19" step="0.1" required />
+          <!-- Câmpuri pentru Persoană Juridică -->
+          <div id="campuriJuridica" class="hidden">
+            <div>
+              <label for="denumire" class="block text-sm font-medium text-gray-700">Denumire Firmă</label>
+              <input type="text" id="denumire" name="denumire" 
+                     class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" />
+            </div>
 
-      <label for="total">Total (lei):</label>
-      <input type="text" id="total" name="total" readonly />
+            <div>
+              <label for="cui" class="block text-sm font-medium text-gray-700">CUI</label>
+              <input type="text" id="cui" name="cui" maxlength="10"
+                     class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" />
+            </div>
 
-      <button type="submit" id="submitBtn">Trimite</button>
-    </form>
+            <div>
+              <label for="nrRegCom" class="block text-sm font-medium text-gray-700">Nr. Reg. Comerțului</label>
+              <input type="text" id="nrRegCom" name="nrRegCom" placeholder="J40/123/2000"
+                     class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" />
+            </div>
+          </div>
 
-    <div id="message"></div>
+          <div>
+            <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+            <input type="email" id="email" name="email" required 
+                   class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" />
+          </div>
+
+          <div>
+            <label for="telefon" class="block text-sm font-medium text-gray-700">Telefon</label>
+            <input type="tel" id="telefon" name="telefon" pattern="[0-9]{10}" required 
+                   class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" />
+          </div>
+
+          <div>
+            <label for="adresa" class="block text-sm font-medium text-gray-700">Adresă</label>
+            <textarea id="adresa" name="adresa" rows="2" required 
+                     class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+          </div>
+
+          <div>
+            <label for="tipPlata" class="block text-sm font-medium text-gray-700">Tip Taxă</label>
+            <select id="tipPlata" name="tipPlata" required
+                    class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+              <option value="">Selectați tipul taxei</option>
+              <option value="impozit_venit">Impozit pe venit</option>
+              <option value="impozit_cladire">Impozit pe clădire</option>
+              <option value="impozit_teren">Impozit pe teren</option>
+              <option value="taxa_auto">Taxă auto (Impozit mijloc transport)</option>
+              <option value="taxa_salubrizare">Taxă de salubrizare</option>
+              <option value="taxa_autorizatie">Taxă autorizație funcționare</option>
+              <option value="taxa_reclama">Taxă pentru afișaj/reclamă</option>
+              <option value="taxa_parcare">Taxă parcare</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="anFiscal" class="block text-sm font-medium text-gray-700">An Fiscal</label>
+            <input type="number" id="anFiscal" name="anFiscal" min="2000" max="2100" 
+                   value="2024" required
+                   class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" />
+          </div>
+
+          <div>
+            <label for="suma" class="block text-sm font-medium text-gray-700">Suma (lei)</label>
+            <input type="number" id="suma" name="suma" step="0.01" required 
+                   class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" />
+          </div>
+
+          <div>
+            <label for="tva" class="block text-sm font-medium text-gray-700">TVA (%)</label>
+            <input type="number" id="tva" name="tva" value="19" step="0.1" required 
+                   class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" />
+          </div>
+
+          <div>
+            <label for="total" class="block text-sm font-medium text-gray-700">Total (lei)</label>
+            <input type="text" id="total" name="total" readonly 
+                   class="mt-1 block w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-md shadow-sm" />
+          </div>
+        </div>
+
+        <div>
+          <button type="submit" id="submitBtn"
+                  class="group relative w-full flex justify-center py-2 px-4 border border-transparent text-sm font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+            Trimite
+          </button>
+        </div>
+      </form>
+
+      <div id="message" class="mt-4 text-center text-sm"></div>
+    </div>
   </div>
 
-  <script src="js/calculations.js"></script>
-  <script src="js/validation.js"></script>
-  <script src="js/form.js"></script>
+  <script src="./calculation.js"></script>
+  <script src="./validation.js"></script>
+  <script src="./form.js"></script>
 </body>
 </html>

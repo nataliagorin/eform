@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<formular>
+  <tipPersoana>fizica</tipPersoana>
+  <detaliiPlata>
+    <tipPlata>taxa_autorizatie</tipPlata>
+    <anFiscal>2024</anFiscal>
+    <suma>1234.00</suma>
+    <tva>19.00</tva>
+    <total>1468.46</total>
+  </detaliiPlata>
+  <contact>
+    <email>ana@gmail.com</email>
+    <telefon>0788992200</telefon>
+    <adresa>sadadada</adresa>
+  </contact>
+  <persoanaFizica>
+    <nume>ghtdfdf</nume>
+    <cnp>1790101413331</cnp>
+  </persoanaFizica>
+</formular>
