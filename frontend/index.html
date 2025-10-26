@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formular Electronic - Plata Taxe</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Formular Electronic - Plata Taxe</h1>
+
+    <form id="taxForm">
+      <label for="nume">Nume complet:</label>
+      <input type="text" id="nume" name="nume" required />
+
+      <label for="cnp">CNP:</label>
+      <input type="text" id="cnp" name="cnp" maxlength="13" required />
+
+      <label for="suma">Suma (lei):</label>
+      <input type="number" id="suma" name="suma" step="0.01" required />
+
+      <label for="tva">TVA (%):</label>
+      <input type="number" id="tva" name="tva" value="19" step="0.1" required />
+
+      <label for="total">Total (lei):</label>
+      <input type="text" id="total" name="total" readonly />
+
+      <button type="submit" id="submitBtn">Trimite</button>
+    </form>
+
+    <div id="message"></div>
+  </div>
+
+  <script src="js/calculations.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>

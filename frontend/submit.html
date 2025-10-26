@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Confirmare Formular</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Formular Trimite cu Succes! 🎉</h1>
+
+    <div id="confirmation">
+      <p>Mulțumim pentru completarea formularului. Detaliile plății tale sunt:</p>
+      <ul>
+        <li><strong>Nume:</strong> <span id="confNume"></span></li>
+        <li><strong>CNP:</strong> <span id="confCNP"></span></li>
+        <li><strong>Suma:</strong> <span id="confSuma"></span> lei</li>
+        <li><strong>TVA:</strong> <span id="confTVA"></span> %</li>
+        <li><strong>Total de plată:</strong> <span id="confTotal"></span> lei</li>
+      </ul>
+    </div>
+
+    <button id="backBtn">Înapoi la formular</button>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const data = JSON.parse(localStorage.getItem("formularData") || "{}");
+
+      if (Object.keys(data).length === 0) {
+        document.getElementById("confirmation").innerHTML = "<p>Nu există date de afișat.</p>";
+      } else {
+        document.getElementById("confNume").textContent = data.nume;
+        document.getElementById("confCNP").textContent = data.cnp;
+        document.getElementById("confSuma").textContent = data.suma.toFixed(2);
+        document.getElementById("confTVA").textContent = data.tva.toFixed(2);
+        document.getElementById("confTotal").textContent = data.total.toFixed(2);
+      }
+
+      document.getElementById("backBtn").addEventListener("click", () => {
+        window.location.href = "index.html";
+      });
+    });
+  </script>
+</body>
+</html>
