@@ -2,19 +2,25 @@
 <formular>
   <tipPersoana>fizica</tipPersoana>
   <detaliiPlata>
-    <tipPlata>taxa_autorizatie</tipPlata>
-    <anFiscal>2024</anFiscal>
-    <suma>2123121.00</suma>
-    <tva>19.00</tva>
-    <total>2526513.99</total>
+    <tipPlata>impozit_teren</tipPlata>
+    <anFiscal>2025</anFiscal>
+    <suma>123.00</suma>
+    <tva>0.00</tva>
+    <total>123.00</total>
   </detaliiPlata>
   <contact>
-    <email>ana@gmail.com</email>
+    <email>dadsadasd@gmail.com</email>
     <telefon>0788992200</telefon>
-    <adresa>ser</adresa>
+    <adresa>aaaaaa</adresa>
   </contact>
+  <beneficiar>
+    <nume>Beneficiar</nume>
+    <cui>6859662</cui>
+    <iban>RO78RZBR4894136372245285</iban>
+  </beneficiar>
   <persoanaFizica>
-    <nume>ghtdfdf</nume>
+    <iban>RO92RZBR4673954638754589</iban>
+    <nume>ANA MARIA</nume>
     <cnp>2810322090612</cnp>
   </persoanaFizica>
 </formular>

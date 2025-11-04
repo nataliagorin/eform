@@ -1,161 +1,199 @@
 // utils/pdfGenerator.js
 const PDFDocument = require('pdfkit');
 const fs = require('fs');
-const path = require('path');
-
-// Helper function for drawing table rows
-function drawTableRow(doc, y, label, value, isTotal = false) {
-  const startX = 50;
-  const width = 495;
-  
-  doc.rect(startX, y, width, 25)
-     .fillColor(isTotal ? '#f1f5f9' : '#ffffff')
-     .fill()
-     .strokeColor('#e2e8f0')
-     .stroke();
-
-  doc.fillColor('#1f2937')
-     .font(isTotal ? 'Helvetica-Bold' : 'Helvetica')
-     .fontSize(11)
-     .text(label, startX + 20, y + 8)
-     .text(value, startX + 300, y + 8);
-
-  return y + 25;
-}
 
 function generatePaymentTable(doc, data, startY) {
   // Table header with adjusted spacing
-  doc.rect(50, startY, 495, 25)
-     .fillColor('#1e40af')
-     .fill();
+  const tableTop = startY;
+  const rowHeight = 25;
+  const col1X = 50;
+  const col2X = 350;
+  const tableRight = 545;
 
-  doc.fillColor('#ffffff')
+  // Header background and text
+  doc.rect(col1X, tableTop, tableRight - col1X, rowHeight).fillColor('#ffffff').stroke('#e2e8f0').fillAndStroke();
+
+  doc.fillColor('#1e293b') // Dark text for header
      .fontSize(11)
      .font('Helvetica-Bold')
-     .text('DESCRIERE', 70, startY + 8)
-     .text('SUMA', 350, startY + 8);
-
-  // Table rows with consistent spacing
-  let rowTop = startY + 25;
+     .text('DESCRIERE', 65, startY + 8)
+     .text('SUMA', col2X + 15, tableTop + 8);
+  
+  let rowY = tableTop + rowHeight;
 
   // Draw rows with tighter spacing
   function addRow(label, value, isTotal = false) {
-    doc.rect(50, rowTop, 495, 25)
-       .fillColor(isTotal ? '#f1f5f9' : '#ffffff')
+    // Row background and horizontal line
+    doc.rect(col1X, rowY, tableRight - col1X, rowHeight)
+       .fillColor(isTotal ? '#f1f5f9' : '#ffffff') // Light gray for total row
        .fill()
-       .strokeColor('#e2e8f0')
+       .strokeColor('#e2e8f0') // slate-200
        .stroke();
 
-    doc.fillColor('#1f2937')
-       .font(isTotal ? 'Helvetica-Bold' : 'Helvetica')
-       .fontSize(11)
-       .text(label, 70, rowTop + 8)
-       .text(value, 350, rowTop + 8);
+    if (isTotal) {
+      doc.fillColor('#6d28d9'); // Use the darker violet for consistency
+    } else {
+      doc.fillColor('#1e293b'); // slate-800
+    }
 
-    rowTop += 25;
+    doc
+       .font(isTotal ? 'Helvetica-Bold' : 'Helvetica')
+       .fontSize(10)
+       .text(label, col1X + 15, rowY + 8)
+       .font('Helvetica')
+       .text(value, col2X - 15, rowY + 8, { align: 'right', width: 180 });
+
+    rowY += rowHeight;
   }
 
-  addRow('Suma:', `${data.suma.toFixed(2)} LEI`);
-  addRow('TVA:', `${data.tva.toFixed(2)}%`);
-  addRow('Total:', `${data.total.toFixed(2)} LEI`, true);
+  const formattedTotal = typeof data.total === 'number' ? data.total.toLocaleString('ro-RO', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : data.total;
+
+  addRow('Suma:', `${data.suma.toLocaleString('ro-RO', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} LEI`);
+  addRow('TVA:', `${data.tva.toFixed(2)} %`);
+  addRow('Total de plata:', `${formattedTotal} LEI`, true);
+
+  // Draw vertical column lines
+  doc.moveTo(col1X, tableTop)
+     .lineTo(col1X, rowY)
+     .moveTo(col2X, tableTop)
+     .lineTo(col2X, rowY)
+     .moveTo(tableRight, tableTop)
+     .lineTo(tableRight, rowY)
+     .strokeColor('#e2e8f0')
+     .stroke();
+
+  // Draw bottom border for the entire table
+  doc.moveTo(col1X, rowY)
+     .lineTo(tableRight, rowY)
+     .strokeColor('#e2e8f0')
+     .stroke();
 }
 
 function drawHeader(doc) {
+  const headerY = doc.y;
+
   // Title
   doc.fontSize(24)
-     .fillColor('#1a365d')
+     .fillColor('#1e293b') // slate-800
      .font('Helvetica-Bold')
-     .text('ORDIN DE PLATA', { align: 'center' });
-}
+     .text('ORDIN DE PLATA', 50, headerY);
 
-function drawDocumentInfo(doc, data) {
-  const boxTop = 100;
-  
-  // Gray background box
-  doc.rect(50, boxTop, 495, 40)
-     .fillColor('#f8fafc')
-     .fill();
-
-  // Document info text
-  doc.fillColor('#475569')
-     .fontSize(10)
+  // Document info on the right
+  const docInfoY = headerY + 5;
+  doc.fontSize(10)
+     .fillColor('#64748b') // slate-500
      .font('Helvetica')
-     .text(`Nr. Document: ${Date.now()}`, 60, boxTop + 12)
-     .text(`Data: ${new Date().toLocaleDateString('en-GB')}`, 350, boxTop + 12);
+     .text(`Nr. Document: ${Date.now()}`, 400, docInfoY, { align: 'right', width: 145 })
+     .text(`Data: ${new Date().toLocaleDateString('ro-RO')}`, 400, doc.y, { align: 'right', width: 145 });
+  
+  doc.moveTo(50, doc.y + 5)
+     .lineTo(545, doc.y + 5)
+     .strokeColor('#e2e8f0') // slate-200
+     .stroke();
 }
 
 function drawField(doc, label, value, y) {
-  doc.font('Helvetica')
-     .text(label, 70, y)
-     .font('Helvetica-Bold')
+  doc.font('Helvetica-Bold')
+     .text(label, 65, y)
+     .font('Helvetica')
      .text(value, 200, y);
 }
 
-function drawPayerInfo(doc, data) {
-  const sectionTop = 160; // Reduced from 180
+function drawSectionHeader(doc, title, y, contentHeight) {
+  // Section Header
+  doc.rect(50, y, 495, 30)
+     .fillColor('#6d28d9') // A less bright violet
+     .fill();
   
-  // Section title
-  doc.fontSize(16)
-     .fillColor('#1e40af')
+  doc.fillColor('#ffffff') // White text
+     .fontSize(14)
      .font('Helvetica-Bold')
-     .text('INFORMATII PLATITOR', 50, sectionTop);
+     .text(title, 60, y + 8);
+  
+  const contentTop = y + 30;
 
-  // White box with border - adjusted spacing
-  doc.rect(50, sectionTop + 25, 495, 110)
+  // White box with border
+  doc.rect(50, contentTop, 495, contentHeight)
      .fillColor('#ffffff')
      .fill()
-     .strokeColor('#e2e8f0')
+     .strokeColor('#e2e8f0') // slate-200
      .stroke();
+
+  return contentTop; // Return the position for the content inside the box
+}
+
+function drawPayerInfo(doc, data) {
+  const sectionTop = doc.y + 25;
+  const contentHeight = data.tipPersoana === 'fizica' ? 105 : 125;
+  const contentTop = drawSectionHeader(doc, 'INFORMATII PLATITOR', sectionTop, contentHeight);
 
   // Content with adjusted spacing
   doc.fontSize(11)
-     .fillColor('#1f2937')
+     .fillColor('#1e293b') // slate-800
      .font('Helvetica');
 
+  const startY = contentTop + 10;
+  const lineHeight = 20;
+  let currentY = startY;
+
   if (data.tipPersoana === 'fizica') {
-    drawField(doc, 'Nume si Prenume:', data.nume, sectionTop + 35);
-    drawField(doc, 'CNP:', data.cnp, sectionTop + 55);
-    drawField(doc, 'Email:', data.email, sectionTop + 75);
-    drawField(doc, 'Telefon:', data.telefon, sectionTop + 95);
+    drawField(doc, 'Nume si Prenume:', data.nume, currentY); currentY += lineHeight;
+    drawField(doc, 'CNP:', data.cnp, currentY); currentY += lineHeight;
+    drawField(doc, 'Cont IBAN:', data.platitorIBAN, currentY); currentY += lineHeight;
+    drawField(doc, 'Email:', data.email, currentY); currentY += lineHeight;
+    drawField(doc, 'Telefon:', data.telefon, currentY);
   } else {
-    drawField(doc, 'Denumire Firma:', data.nume, sectionTop + 35);
-    drawField(doc, 'CUI:', data.cui, sectionTop + 55);
-    drawField(doc, 'Nr. Reg. Com.:', data.nrRegCom, sectionTop + 75);
-    drawField(doc, 'Email:', data.email, sectionTop + 95);
-    drawField(doc, 'Telefon:', data.telefon, sectionTop + 115);
+    drawField(doc, 'Denumire Firma:', data.nume, currentY); currentY += lineHeight;
+    drawField(doc, 'CUI:', data.cui, currentY); currentY += lineHeight;
+    drawField(doc, 'Nr. Reg. Com.:', data.nrRegCom, currentY); currentY += lineHeight;
+    drawField(doc, 'Cont IBAN:', data.platitorIBAN, currentY); currentY += lineHeight;
+    drawField(doc, 'Email:', data.email, currentY); currentY += lineHeight;
+    drawField(doc, 'Telefon:', data.telefon, currentY);
   }
+  doc.y = contentTop + contentHeight;
+}
+
+function drawBeneficiaryInfo(doc, data) {
+  const sectionTop = doc.y + 15;
+  const contentTop = drawSectionHeader(doc, 'INFORMATII BENEFICIAR', sectionTop, 70);
+
+  doc.fontSize(11)
+     .fillColor('#1e293b') // slate-800
+     .font('Helvetica');
+
+  drawField(doc, 'Nume Beneficiar:', data.beneficiarNume, contentTop + 10);
+  drawField(doc, 'CUI/CIF Beneficiar:', data.beneficiarCUI, contentTop + 30);
+  drawField(doc, 'Cont IBAN:', data.beneficiarIBAN, contentTop + 50);
+  doc.y = contentTop + 70;
 }
 
 function drawPaymentDetails(doc, data) {
-  const sectionTop = 310;
-
-  // Section title with adjusted spacing
-  doc.fontSize(16)
-     .fillColor('#1e40af')
-     .font('Helvetica-Bold')
-     .text('DETALII PLATA', 50, sectionTop);
-
-  // Payment info box with tighter spacing
-  doc.rect(50, sectionTop + 20, 495, 50)  // Reduced height from 60 to 50
-     .fillColor('#ffffff')
-     .fill()
-     .strokeColor('#e2e8f0')
-     .stroke();
+  const tableHeight = 100; // 4 rows * 25px height
+  const sectionContentHeight = 60 + tableHeight; // Height for fields + table + padding
+  const sectionTop = doc.y + 15;
+  const contentTop = drawSectionHeader(doc, 'DETALII PLATA', sectionTop, sectionContentHeight);
 
   // Content with tighter spacing
-  drawField(doc, 'Tip Plata:', data.tipPlata.replace(/_/g, ' ').toUpperCase(), sectionTop + 30);
-  drawField(doc, 'An Fiscal:', data.anFiscal.toString(), sectionTop + 45);
+  drawField(doc, 'Tip Plata:', data.tipPlata.replace(/_/g, ' ').toUpperCase(), contentTop + 10);
+  drawField(doc, 'An Fiscal:', data.anFiscal.toString(), contentTop + 25);
 
-  // Move table closer to the header
-  generatePaymentTable(doc, data, sectionTop + 80); // Reduced from +100 to +80
+  // Add a separator line before the table
+  doc.moveTo(65, contentTop + 50)
+     .lineTo(530, contentTop + 50)
+     .strokeColor('#e2e8f0') // slate-200
+     .stroke();
+
+  // Draw the payment table inside the section
+  generatePaymentTable(doc, data, contentTop + 60);
+  doc.y = contentTop + sectionContentHeight;
 }
 
 function drawFooter(doc) {
-  doc.fontSize(8)
-     .fillColor('#94a3b8')
+  doc.fontSize(9)
+     .fillColor('#64748b') // slate-500
      .font('Helvetica')
      .text(
-       'Document generat automat de sistemul E-Form. Valid fara semnatura.',
+       'Document generat automat prin sistemul E-Form. Valid fara semnatura si stampila.',
        50,
        doc.page.height - 50,
        { align: 'center' }
@@ -178,11 +216,14 @@ exports.generatePDF = (data, filePath) => {
       const stream = fs.createWriteStream(filePath);
       doc.pipe(stream);
 
+      // Add a light gray background to the entire page
+      doc.rect(0, 0, doc.page.width, doc.page.height)
+         .fillColor('#f8fafc').fill(); // Fundal
+
       drawHeader(doc);
-      drawDocumentInfo(doc, data);
       drawPayerInfo(doc, data);
+      drawBeneficiaryInfo(doc, data);
       drawPaymentDetails(doc, data);
-      generatePaymentTable(doc, data, 410); // Adjusted position for the table
       drawFooter(doc);
 
       doc.end();

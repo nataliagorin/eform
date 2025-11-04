@@ -2,19 +2,25 @@
 <formular>
   <tipPersoana>fizica</tipPersoana>
   <detaliiPlata>
-    <tipPlata>taxa_autorizatie</tipPlata>
-    <anFiscal>2024</anFiscal>
-    <suma>1234.00</suma>
-    <tva>19.00</tva>
-    <total>1468.46</total>
+    <tipPlata>taxa_salubrizare</tipPlata>
+    <anFiscal>2025</anFiscal>
+    <suma>12.00</suma>
+    <tva>21.00</tva>
+    <total>14.52</total>
   </detaliiPlata>
   <contact>
-    <email>ana@gmail.com</email>
+    <email>dadsadasd@gmail.com</email>
     <telefon>0788992200</telefon>
-    <adresa>sadadada</adresa>
+    <adresa>aaaa</adresa>
   </contact>
+  <beneficiar>
+    <nume>Beneficiar</nume>
+    <cui>6859662</cui>
+    <iban>RO78RZBR4894136372245285</iban>
+  </beneficiar>
   <persoanaFizica>
-    <nume>ghtdfdf</nume>
+    <iban>RO92RZBR4673954638754589</iban>
+    <nume>Ana Pop</nume>
     <cnp>1790101413331</cnp>
   </persoanaFizica>
 </formular>

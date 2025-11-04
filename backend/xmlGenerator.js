@@ -20,16 +20,23 @@ exports.generateXML = (data, filePath) => {
             .ele('telefon').txt(data.telefon).up()
             .ele('adresa').txt(data.adresa).up()
           .up();
+      
+      doc.ele('beneficiar')
+        .ele('nume').txt(data.beneficiarNume).up()
+        .ele('cui').txt(data.beneficiarCUI).up()
+        .ele('iban').txt(data.beneficiarIBAN).up();
 
       // Add person-specific details
       if (data.tipPersoana === 'fizica') {
         doc.ele('persoanaFizica')
+          .ele('iban').txt(data.platitorIBAN).up()
           .ele('nume').txt(data.nume).up()
           .ele('cnp').txt(data.cnp).up();
       } else {
         doc.ele('persoanaJuridica')
           .ele('denumire').txt(data.nume).up()
           .ele('cui').txt(data.cui).up()
+          .ele('iban').txt(data.platitorIBAN).up()
           .ele('nrRegCom').txt(data.nrRegCom).up();
       }
 

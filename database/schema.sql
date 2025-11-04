@@ -1,6 +1,3 @@
--- Drop existing table if exists
-DROP TABLE IF EXISTS formular;
-
 -- Create table with updated schema
 CREATE TABLE IF NOT EXISTS formular (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -9,6 +6,7 @@ CREATE TABLE IF NOT EXISTS formular (
     cnp TEXT,
     cui TEXT,
     nr_reg_com TEXT,
+    platitor_iban TEXT NOT NULL,
     email TEXT NOT NULL,
     telefon TEXT NOT NULL,
     adresa TEXT NOT NULL,
@@ -17,6 +15,9 @@ CREATE TABLE IF NOT EXISTS formular (
     suma REAL NOT NULL,
     tva REAL NOT NULL,
     total REAL NOT NULL,
+    beneficiar_nume TEXT NOT NULL,
+    beneficiar_cui TEXT NOT NULL,
+    beneficiar_iban TEXT NOT NULL,
     pdf_path TEXT,
     xml_path TEXT,
     data_trimiterii DATETIME DEFAULT CURRENT_TIMESTAMP

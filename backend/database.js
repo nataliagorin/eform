@@ -11,10 +11,12 @@ if (!fs.existsSync(dbDir)) {
 
 const dbPath = path.join(dbDir, 'formular.db');
 
+/* Pentru a asigura persistența datelor, acest bloc este comentat.
 // Delete existing database file if it exists
 if (fs.existsSync(dbPath)) {
     fs.unlinkSync(dbPath);
 }
+*/
 
 const db = new sqlite3.Database(dbPath, (err) => {
     if (err) {

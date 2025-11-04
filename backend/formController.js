@@ -14,10 +14,14 @@ if (!fs.existsSync(uploadsDir)) {
 exports.submitForm = async (req, res) => {
   try {
     const {
-      tipPersoana, nume, cnp, cui, nrRegCom,
-      email, telefon, adresa, tipPlata,
-      anFiscal, suma, tva, total
+      tipPersoana, nume, cnp, cui, nrRegCom, platitorIBAN,
+      email, telefon, adresa, tipPlata, anFiscal, suma, tva, total,
+      // Beneficiary fields
+      beneficiarNume, beneficiarCUI, beneficiarIBAN
     } = req.body;
+
+    // Convert total back to a number if it's formatted as a string
+    const numericTotal = typeof total === 'string' ? parseFloat(total.replace(/,/g, '')) : total;
 
     // Create uploads directories if they don't exist
     const pdfDir = path.join(uploadsDir, 'pdf');
@@ -34,8 +38,8 @@ exports.submitForm = async (req, res) => {
 
     // Generate both files
     await Promise.all([
-      pdfGenerator.generatePDF(req.body, pdfPath),
-      xmlGenerator.generateXML(req.body, xmlPath)
+      pdfGenerator.generatePDF({ ...req.body, total: numericTotal }, pdfPath),
+      xmlGenerator.generateXML({ ...req.body, total: numericTotal }, xmlPath)
     ]);
 
     // Verify files were created
@@ -46,17 +50,18 @@ exports.submitForm = async (req, res) => {
     // Save to database
     const query = `
       INSERT INTO formular (
-        tip_persoana, nume, cnp, cui, nr_reg_com,
-        email, telefon, adresa, tip_plata,
-        an_fiscal, suma, tva, total,
+        tip_persoana, nume, cnp, cui, nr_reg_com, platitor_iban, email, telefon, adresa,
+        tip_plata, an_fiscal, suma, tva, total,
+        beneficiar_nume, beneficiar_cui, beneficiar_iban,
         pdf_path, xml_path
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     `;
 
     const params = [
-      tipPersoana, nume, cnp || null, cui || null, nrRegCom || null,
+      tipPersoana, nume, cnp || null, cui || null, nrRegCom || null, platitorIBAN,
       email, telefon, adresa, tipPlata,
-      anFiscal, suma, tva, total,
+      anFiscal, suma, tva, numericTotal,
+      beneficiarNume, beneficiarCUI, beneficiarIBAN,
       pdfPath, xmlPath
     ];
 

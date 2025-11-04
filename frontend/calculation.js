@@ -14,7 +14,12 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     const total = suma + (suma * tva / 100);
-    totalInput.value = total.toFixed(2);
+    
+    // Format the number with commas for thousands and keep two decimal places.
+    totalInput.value = total.toLocaleString('en-US', {
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2
+    });
   }
 
   // Add event listeners
