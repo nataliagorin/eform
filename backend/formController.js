@@ -3,78 +3,51 @@ const path = require('path');
 const fs = require('fs');
 const pdfGenerator = require('./pdfGenerator');
 const xmlGenerator = require('./xmlGenerator');
-const db = require('./database');
-
+const shortid = require('shortid');
+const db = require('./database'); // Use the shared database instance
 const uploadsDir = path.join(__dirname, '..', 'uploads');
-if (!fs.existsSync(uploadsDir)) {
-  fs.mkdirSync(path.join(uploadsDir, 'pdf'), { recursive: true });
-  fs.mkdirSync(path.join(uploadsDir, 'xml'), { recursive: true });
-}
 
 exports.submitForm = async (req, res) => {
   try {
-    const {
-      tipPersoana, nume, cnp, cui, nrRegCom, platitorIBAN,
-      email, telefon, adresa, tipPlata, anFiscal, suma, tva, total,
-      // Beneficiary fields
-      beneficiarNume, beneficiarCUI, beneficiarIBAN
-    } = req.body;
+    const formData = req.body;
 
     // Convert total back to a number if it's formatted as a string
-    const numericTotal = typeof total === 'string' ? parseFloat(total.replace(/,/g, '')) : total;
+    const numericTotal = typeof formData.total === 'string' ? parseFloat(formData.total.replace(/,/g, '')) : formData.total;
 
-    // Create uploads directories if they don't exist
-    const pdfDir = path.join(uploadsDir, 'pdf');
-    const xmlDir = path.join(uploadsDir, 'xml');
-    if (!fs.existsSync(pdfDir)) fs.mkdirSync(pdfDir, { recursive: true });
-    if (!fs.existsSync(xmlDir)) fs.mkdirSync(xmlDir, { recursive: true });
+    // Save payment record to our JSON database
+    const newPayment = {
+      id: shortid.generate(),
+      tip_plata: formData.tipPlata, // Match the field name used in reports
+      suma: numericTotal,
+      data_platii: new Date().toISOString(),
+      ...formData // Save all other form data
+    };
+    db.get('plati').push(newPayment).write();
 
     // Generate filenames based on person type
-    const identifier = tipPersoana === 'fizica' ? cnp : cui;
-    const pdfPath = path.join(pdfDir, `ordin_plata_${tipPersoana}_${identifier}.pdf`);
-    const xmlPath = path.join(xmlDir, `formular_${tipPersoana}_${identifier}.xml`);
+    const identifier = formData.tipPersoana === 'fizica' ? formData.cnp : formData.cui;
+    const pdfPath = path.join(uploadsDir, 'pdf', `ordin_plata_${formData.tipPersoana}_${identifier}.pdf`);
+    const xmlPath = path.join(uploadsDir, 'xml', `formular_${formData.tipPersoana}_${identifier}.xml`);
 
     console.log('Generating files at:', { pdfPath, xmlPath });
 
     // Generate both files
     await Promise.all([
-      pdfGenerator.generatePDF({ ...req.body, total: numericTotal }, pdfPath),
-      xmlGenerator.generateXML({ ...req.body, total: numericTotal }, xmlPath)
+      pdfGenerator.generatePDF({ ...formData, total: numericTotal }, pdfPath),
+      xmlGenerator.generateXML({ ...formData, total: numericTotal }, xmlPath)
     ]);
 
     // Verify files were created
     if (!fs.existsSync(pdfPath) || !fs.existsSync(xmlPath)) {
       throw new Error('Failed to generate files');
     }
-
-    // Save to database
-    const query = `
-      INSERT INTO formular (
-        tip_persoana, nume, cnp, cui, nr_reg_com, platitor_iban, email, telefon, adresa,
-        tip_plata, an_fiscal, suma, tva, total,
-        beneficiar_nume, beneficiar_cui, beneficiar_iban,
-        pdf_path, xml_path
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-    `;
-
-    const params = [
-      tipPersoana, nume, cnp || null, cui || null, nrRegCom || null, platitorIBAN,
-      email, telefon, adresa, tipPlata,
-      anFiscal, suma, tva, numericTotal,
-      beneficiarNume, beneficiarCUI, beneficiarIBAN,
-      pdfPath, xmlPath
-    ];
-
-    db.run(query, params, function(err) {
-      if (err) {
-        console.error('Database error:', err);
-        return res.status(500).json({ message: 'Eroare la salvarea în baza de date.' });
-      }
-
-      res.status(200).json({ 
-        message: 'Formularul a fost trimis cu succes!',
-        data: { tipPersoana, identifier }
-      });
+    
+    // Update the record with file paths
+    db.get('plati').find({ id: newPayment.id }).assign({ pdf_path: pdfPath, xml_path: xmlPath }).write();
+    
+    res.status(200).json({ 
+      message: 'Formularul a fost trimis cu succes!',
+      data: { tipPersoana: formData.tipPersoana, identifier }
     });
 
   } catch (err) {

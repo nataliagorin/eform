@@ -1,0 +1,5004 @@
+{
+  "plati": [
+    {
+      "id": "AnXrwKDMO",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 704.37,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-24T05:12:18.821Z",
+      "nume": "Utilizator Test",
+      "email": "test0@example.com"
+    },
+    {
+      "id": "qMNr61u7y_",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 204.31,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-11-17T21:28:24.673Z",
+      "nume": "Utilizator Test",
+      "email": "test1@example.com"
+    },
+    {
+      "id": "lP6uu6nmbd",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 248.3,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-29T09:36:25.065Z",
+      "nume": "Utilizator Test",
+      "email": "test2@example.com"
+    },
+    {
+      "id": "8NoSIoWjBX",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 470.8,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-15T05:48:07.027Z",
+      "nume": "Utilizator Test",
+      "email": "test3@example.com"
+    },
+    {
+      "id": "aK22dmD3cB",
+      "tip_plata": "impozit_auto",
+      "suma": 474.25,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-02-28T09:50:48.762Z",
+      "nume": "Utilizator Test",
+      "email": "test4@example.com"
+    },
+    {
+      "id": "xO13U7yzHv",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 2455.41,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-08-26T01:16:52.368Z",
+      "nume": "Utilizator Test",
+      "email": "test5@example.com"
+    },
+    {
+      "id": "ra2lJkkWm1",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 75.1,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-02-14T12:46:05.829Z",
+      "nume": "Utilizator Test",
+      "email": "test6@example.com"
+    },
+    {
+      "id": "0lN68TmHzC",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 58.45,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-07-05T07:44:48.018Z",
+      "nume": "Utilizator Test",
+      "email": "test7@example.com"
+    },
+    {
+      "id": "_fZawfy7q_",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 154.81,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-07-03T13:18:52.238Z",
+      "nume": "Utilizator Test",
+      "email": "test8@example.com"
+    },
+    {
+      "id": "YDzDUGQybi",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 144.94,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-01-16T00:45:22.185Z",
+      "nume": "Utilizator Test",
+      "email": "test9@example.com"
+    },
+    {
+      "id": "AT_GBGYEu_",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 666.33,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-01-06T23:15:39.690Z",
+      "nume": "Utilizator Test",
+      "email": "test10@example.com"
+    },
+    {
+      "id": "oFdB0bJeGX",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 1499.93,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-26T03:44:44.945Z",
+      "nume": "Utilizator Test",
+      "email": "test11@example.com"
+    },
+    {
+      "id": "ohniWH_h1K",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 321.97,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-21T03:51:26.417Z",
+      "nume": "Utilizator Test",
+      "email": "test12@example.com"
+    },
+    {
+      "id": "7-xdIbJkZB",
+      "tip_plata": "impozit_auto",
+      "suma": 2079.04,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-04T13:24:23.635Z",
+      "nume": "Utilizator Test",
+      "email": "test13@example.com"
+    },
+    {
+      "id": "68LEoXfFZX",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 738.1,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-10-23T06:45:25.547Z",
+      "nume": "Utilizator Test",
+      "email": "test14@example.com"
+    },
+    {
+      "id": "5wLuav8ng6",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 821.37,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-12-09T04:20:21.815Z",
+      "nume": "Utilizator Test",
+      "email": "test15@example.com"
+    },
+    {
+      "id": "tbVE5dEIcZm",
+      "tip_plata": "impozit_auto",
+      "suma": 2042.79,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-02T05:10:56.711Z",
+      "nume": "Utilizator Test",
+      "email": "test16@example.com"
+    },
+    {
+      "id": "TZnuJeGt2ZN",
+      "tip_plata": "impozit_auto",
+      "suma": 105.96,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-12T04:25:24.760Z",
+      "nume": "Utilizator Test",
+      "email": "test17@example.com"
+    },
+    {
+      "id": "5ysId_a9-Ie",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 908.66,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-14T14:27:02.410Z",
+      "nume": "Utilizator Test",
+      "email": "test18@example.com"
+    },
+    {
+      "id": "d3VjtopwJtX",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 1865.79,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-26T23:08:10.765Z",
+      "nume": "Utilizator Test",
+      "email": "test19@example.com"
+    },
+    {
+      "id": "Ohp01KJJC0g",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 494.01,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-21T21:57:11.861Z",
+      "nume": "Utilizator Test",
+      "email": "test20@example.com"
+    },
+    {
+      "id": "j6Ho8xImtOi",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 177.53,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-22T19:32:51.205Z",
+      "nume": "Utilizator Test",
+      "email": "test21@example.com"
+    },
+    {
+      "id": "QkDFL90OE5I",
+      "tip_plata": "impozit_auto",
+      "suma": 184.36,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-09T00:20:18.893Z",
+      "nume": "Utilizator Test",
+      "email": "test22@example.com"
+    },
+    {
+      "id": "4tcJ8EWAKfA",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 350.68,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-12T18:55:33.422Z",
+      "nume": "Utilizator Test",
+      "email": "test23@example.com"
+    },
+    {
+      "id": "Kprq9K6IHRr",
+      "tip_plata": "impozit_auto",
+      "suma": 392.9,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-08-07T08:35:13.652Z",
+      "nume": "Utilizator Test",
+      "email": "test24@example.com"
+    },
+    {
+      "id": "3owcA40pt8s",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 2133.79,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-05T11:45:41.245Z",
+      "nume": "Utilizator Test",
+      "email": "test25@example.com"
+    },
+    {
+      "id": "MkVchvZo6gW",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 296.67,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-05T14:47:47.257Z",
+      "nume": "Utilizator Test",
+      "email": "test26@example.com"
+    },
+    {
+      "id": "Whbk8n-sSPg",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 387.79,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-21T23:11:33.147Z",
+      "nume": "Utilizator Test",
+      "email": "test27@example.com"
+    },
+    {
+      "id": "yiUCQAAYRyk",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 568.08,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-08-06T08:49:39.712Z",
+      "nume": "Utilizator Test",
+      "email": "test28@example.com"
+    },
+    {
+      "id": "7W2n47psZnI",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 88.19,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-04-12T23:35:22.786Z",
+      "nume": "Utilizator Test",
+      "email": "test29@example.com"
+    },
+    {
+      "id": "5O_-nCT2wOP",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 1904.45,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-04T06:17:16.306Z",
+      "nume": "Utilizator Test",
+      "email": "test30@example.com"
+    },
+    {
+      "id": "2u7_yJslybQ",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 205.35,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-29T20:31:57.084Z",
+      "nume": "Utilizator Test",
+      "email": "test31@example.com"
+    },
+    {
+      "id": "wm7q1SbJkdT",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 577.29,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-05T05:50:05.844Z",
+      "nume": "Utilizator Test",
+      "email": "test32@example.com"
+    },
+    {
+      "id": "Pz-F9vEvKq4",
+      "tip_plata": "impozit_auto",
+      "suma": 1030.73,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-10-27T00:53:27.942Z",
+      "nume": "Utilizator Test",
+      "email": "test33@example.com"
+    },
+    {
+      "id": "p4aonQlMgfM",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 656.93,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-04T22:47:33.380Z",
+      "nume": "Utilizator Test",
+      "email": "test34@example.com"
+    },
+    {
+      "id": "KuZdEXEH1kZ",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 384.14,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-22T06:40:55.887Z",
+      "nume": "Utilizator Test",
+      "email": "test35@example.com"
+    },
+    {
+      "id": "K7_WUCqsxx9",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 339.13,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-11T02:09:15.997Z",
+      "nume": "Utilizator Test",
+      "email": "test36@example.com"
+    },
+    {
+      "id": "DOt17mLI3w3",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 883.57,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-09-23T10:03:07.176Z",
+      "nume": "Utilizator Test",
+      "email": "test37@example.com"
+    },
+    {
+      "id": "ScM5D_x-jVz",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 486.9,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-12T08:02:54.273Z",
+      "nume": "Utilizator Test",
+      "email": "test38@example.com"
+    },
+    {
+      "id": "fQ0cJM0xfqk",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 263.59,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-04T11:29:06.943Z",
+      "nume": "Utilizator Test",
+      "email": "test39@example.com"
+    },
+    {
+      "id": "IRQdgfEr8Y2",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 2127.54,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-02-09T18:07:05.056Z",
+      "nume": "Utilizator Test",
+      "email": "test40@example.com"
+    },
+    {
+      "id": "ObJAjpmAZ-E",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 335.61,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-02-17T06:51:23.373Z",
+      "nume": "Utilizator Test",
+      "email": "test41@example.com"
+    },
+    {
+      "id": "dKO3XbwWywk",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 368.28,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-02-23T19:01:52.643Z",
+      "nume": "Utilizator Test",
+      "email": "test42@example.com"
+    },
+    {
+      "id": "F17ZzDugv1S",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 102.04,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-12T05:41:46.025Z",
+      "nume": "Utilizator Test",
+      "email": "test43@example.com"
+    },
+    {
+      "id": "-pxcyYdRsz8",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 656.73,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-03-04T22:51:56.994Z",
+      "nume": "Utilizator Test",
+      "email": "test44@example.com"
+    },
+    {
+      "id": "jKcsCLGQhvq",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 663.71,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-29T05:54:37.191Z",
+      "nume": "Utilizator Test",
+      "email": "test45@example.com"
+    },
+    {
+      "id": "1sdbID0CQcu",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 918.77,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-23T17:38:06.384Z",
+      "nume": "Utilizator Test",
+      "email": "test46@example.com"
+    },
+    {
+      "id": "OatsFqVb4Uv",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 524.45,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-17T14:51:22.798Z",
+      "nume": "Utilizator Test",
+      "email": "test47@example.com"
+    },
+    {
+      "id": "J7cwBW3XzP6",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 430.96,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-26T20:24:09.268Z",
+      "nume": "Utilizator Test",
+      "email": "test48@example.com"
+    },
+    {
+      "id": "QeuwhH3DdP7",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 195.03,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-07-18T03:52:20.565Z",
+      "nume": "Utilizator Test",
+      "email": "test49@example.com"
+    },
+    {
+      "id": "D2MBO60wtr8",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 403.35,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-07-06T23:31:48.396Z",
+      "nume": "Utilizator Test",
+      "email": "test50@example.com"
+    },
+    {
+      "id": "FH0iDbhojz1",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 759.77,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-27T10:04:00.515Z",
+      "nume": "Utilizator Test",
+      "email": "test51@example.com"
+    },
+    {
+      "id": "NaeDc_2B2O6",
+      "tip_plata": "impozit_auto",
+      "suma": 1134.88,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-09-14T20:37:13.906Z",
+      "nume": "Utilizator Test",
+      "email": "test52@example.com"
+    },
+    {
+      "id": "TfjxqK_DPkd",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 262.81,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-12-14T13:32:22.297Z",
+      "nume": "Utilizator Test",
+      "email": "test53@example.com"
+    },
+    {
+      "id": "O8uFSIjAmJf",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 231.76,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-03T10:09:45.967Z",
+      "nume": "Utilizator Test",
+      "email": "test54@example.com"
+    },
+    {
+      "id": "tO6t7pYvJQh",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1143.07,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-12-12T06:45:18.001Z",
+      "nume": "Utilizator Test",
+      "email": "test55@example.com"
+    },
+    {
+      "id": "AxDaRVbSd-o",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 199.22,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-07-09T09:24:15.257Z",
+      "nume": "Utilizator Test",
+      "email": "test56@example.com"
+    },
+    {
+      "id": "o6AVqk51ftQ",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 2048.59,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-01-20T00:53:33.090Z",
+      "nume": "Utilizator Test",
+      "email": "test57@example.com"
+    },
+    {
+      "id": "-7S4MNCZLW-",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 371.63,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-10-14T16:10:18.100Z",
+      "nume": "Utilizator Test",
+      "email": "test58@example.com"
+    },
+    {
+      "id": "RZ6C579P8jc",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 768.67,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-28T05:28:14.985Z",
+      "nume": "Utilizator Test",
+      "email": "test59@example.com"
+    },
+    {
+      "id": "c0gFlmuukaR",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 93.29,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-03-24T16:02:49.972Z",
+      "nume": "Utilizator Test",
+      "email": "test60@example.com"
+    },
+    {
+      "id": "MXNYgJDTFSS",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 312.42,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-26T19:49:33.483Z",
+      "nume": "Utilizator Test",
+      "email": "test61@example.com"
+    },
+    {
+      "id": "MlshBplkjcg",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 923.1,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-11T08:49:38.323Z",
+      "nume": "Utilizator Test",
+      "email": "test62@example.com"
+    },
+    {
+      "id": "rk8dLFea-Jg",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 515.28,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-04-02T13:20:04.875Z",
+      "nume": "Utilizator Test",
+      "email": "test63@example.com"
+    },
+    {
+      "id": "QVqYDUoYwzi",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 370.96,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-04-15T06:15:49.365Z",
+      "nume": "Utilizator Test",
+      "email": "test64@example.com"
+    },
+    {
+      "id": "b8x5Iz2B8dX",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 494.01,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-29T15:52:56.385Z",
+      "nume": "Utilizator Test",
+      "email": "test65@example.com"
+    },
+    {
+      "id": "gph4uN1fnVT",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 294.75,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-03-06T11:26:24.642Z",
+      "nume": "Utilizator Test",
+      "email": "test66@example.com"
+    },
+    {
+      "id": "wxERMFXG_78",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 452.3,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-04-09T07:39:42.485Z",
+      "nume": "Utilizator Test",
+      "email": "test67@example.com"
+    },
+    {
+      "id": "Ka1tg_k92gM",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 457.27,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-08-19T03:39:38.330Z",
+      "nume": "Utilizator Test",
+      "email": "test68@example.com"
+    },
+    {
+      "id": "U4xvwDFSfbS",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 695.42,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-01T20:43:27.416Z",
+      "nume": "Utilizator Test",
+      "email": "test69@example.com"
+    },
+    {
+      "id": "gJuiS_28fIR",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 104.37,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-04T01:24:01.528Z",
+      "nume": "Utilizator Test",
+      "email": "test70@example.com"
+    },
+    {
+      "id": "4dMbcZn8yu0",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 396.85,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-04-13T00:48:06.906Z",
+      "nume": "Utilizator Test",
+      "email": "test71@example.com"
+    },
+    {
+      "id": "vizFO2iyrN_",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 215.42,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-10T17:56:38.897Z",
+      "nume": "Utilizator Test",
+      "email": "test72@example.com"
+    },
+    {
+      "id": "-_yQyPDLVZK",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 196.71,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-22T00:38:55.325Z",
+      "nume": "Utilizator Test",
+      "email": "test73@example.com"
+    },
+    {
+      "id": "1QX5PjiudEQ",
+      "tip_plata": "impozit_auto",
+      "suma": 1430.93,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-15T04:49:57.141Z",
+      "nume": "Utilizator Test",
+      "email": "test74@example.com"
+    },
+    {
+      "id": "Lo52xuu0fiH",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 2087.46,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-09-18T02:58:50.371Z",
+      "nume": "Utilizator Test",
+      "email": "test75@example.com"
+    },
+    {
+      "id": "QBZZc7aPLQ-",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 749.92,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-09T12:41:08.356Z",
+      "nume": "Utilizator Test",
+      "email": "test76@example.com"
+    },
+    {
+      "id": "bUdx2rYNQ9q",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 668.09,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-12-09T17:16:18.534Z",
+      "nume": "Utilizator Test",
+      "email": "test77@example.com"
+    },
+    {
+      "id": "FMXr0DwNDGs",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 615.68,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-07-02T11:43:07.466Z",
+      "nume": "Utilizator Test",
+      "email": "test78@example.com"
+    },
+    {
+      "id": "PgERaiy0aOC",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 478.98,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-04-08T08:25:30.054Z",
+      "nume": "Utilizator Test",
+      "email": "test79@example.com"
+    },
+    {
+      "id": "6TQRHaXIXKO",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 1668.3,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-01-27T06:30:22.389Z",
+      "nume": "Utilizator Test",
+      "email": "test80@example.com"
+    },
+    {
+      "id": "OoiozPR4rqB",
+      "tip_plata": "impozit_auto",
+      "suma": 352.93,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-25T13:09:32.791Z",
+      "nume": "Utilizator Test",
+      "email": "test81@example.com"
+    },
+    {
+      "id": "I6VYYAD_Zr9",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 244.7,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-11T03:06:30.144Z",
+      "nume": "Utilizator Test",
+      "email": "test82@example.com"
+    },
+    {
+      "id": "YOuGfyISdn1",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 104.38,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-06-11T21:15:50.703Z",
+      "nume": "Utilizator Test",
+      "email": "test83@example.com"
+    },
+    {
+      "id": "k5JXQlRfVx2",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 705.81,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-02-05T09:21:37.339Z",
+      "nume": "Utilizator Test",
+      "email": "test84@example.com"
+    },
+    {
+      "id": "rHYOJWS53wb",
+      "tip_plata": "impozit_auto",
+      "suma": 2066.89,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-03T00:47:21.602Z",
+      "nume": "Utilizator Test",
+      "email": "test85@example.com"
+    },
+    {
+      "id": "UXs8721hnwx",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 2250.44,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-21T12:54:44.991Z",
+      "nume": "Utilizator Test",
+      "email": "test86@example.com"
+    },
+    {
+      "id": "NZI68wnfGer",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1499.06,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-04T17:12:36.686Z",
+      "nume": "Utilizator Test",
+      "email": "test87@example.com"
+    },
+    {
+      "id": "K1G-Km5tvSf",
+      "tip_plata": "impozit_auto",
+      "suma": 347.67,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-23T05:07:09.924Z",
+      "nume": "Utilizator Test",
+      "email": "test88@example.com"
+    },
+    {
+      "id": "IZ9RJCpjybX",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 487.78,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-09T22:43:37.089Z",
+      "nume": "Utilizator Test",
+      "email": "test89@example.com"
+    },
+    {
+      "id": "R3MXNofMmBl",
+      "tip_plata": "impozit_auto",
+      "suma": 1610.04,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-06T16:08:23.325Z",
+      "nume": "Utilizator Test",
+      "email": "test90@example.com"
+    },
+    {
+      "id": "hIcyzpqhVhT",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 1351.37,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-23T19:15:12.438Z",
+      "nume": "Utilizator Test",
+      "email": "test91@example.com"
+    },
+    {
+      "id": "IE93iNArwIE",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 212.87,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-04-21T21:55:13.968Z",
+      "nume": "Utilizator Test",
+      "email": "test92@example.com"
+    },
+    {
+      "id": "ZJq8vMzpxDo",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 444.07,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-12T07:15:00.254Z",
+      "nume": "Utilizator Test",
+      "email": "test93@example.com"
+    },
+    {
+      "id": "gXpJKmZW5IP",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 440.93,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-11T05:38:49.291Z",
+      "nume": "Utilizator Test",
+      "email": "test94@example.com"
+    },
+    {
+      "id": "-BXeBNklLgZ",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 186.48,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-02-08T07:05:04.144Z",
+      "nume": "Utilizator Test",
+      "email": "test95@example.com"
+    },
+    {
+      "id": "vnAuhU_XO0c",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 325.55,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-04-27T05:29:42.043Z",
+      "nume": "Utilizator Test",
+      "email": "test96@example.com"
+    },
+    {
+      "id": "3SC1dxTmzMT",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 178.58,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-02-23T10:06:15.396Z",
+      "nume": "Utilizator Test",
+      "email": "test97@example.com"
+    },
+    {
+      "id": "kxGBHs4R6YZ",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 127.38,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-14T15:37:31.606Z",
+      "nume": "Utilizator Test",
+      "email": "test98@example.com"
+    },
+    {
+      "id": "aJEtATOB8f1",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1383.99,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-06T17:23:31.647Z",
+      "nume": "Utilizator Test",
+      "email": "test99@example.com"
+    },
+    {
+      "id": "c8VkR652vOR",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1277.47,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-06-22T11:21:21.478Z",
+      "nume": "Utilizator Test",
+      "email": "test100@example.com"
+    },
+    {
+      "id": "1z2q_UHTqCm",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 362.96,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-07-20T09:39:27.436Z",
+      "nume": "Utilizator Test",
+      "email": "test101@example.com"
+    },
+    {
+      "id": "HE79NodG969",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 112.82,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-08T02:48:06.926Z",
+      "nume": "Utilizator Test",
+      "email": "test102@example.com"
+    },
+    {
+      "id": "dyh8Gl2SG7F",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 293.21,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-16T05:02:34.779Z",
+      "nume": "Utilizator Test",
+      "email": "test103@example.com"
+    },
+    {
+      "id": "ax4YlfXNmST",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 916.14,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-23T16:12:25.870Z",
+      "nume": "Utilizator Test",
+      "email": "test104@example.com"
+    },
+    {
+      "id": "oh2rKXI4ogI",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 1665.04,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-30T11:35:58.406Z",
+      "nume": "Utilizator Test",
+      "email": "test105@example.com"
+    },
+    {
+      "id": "bjDCqEwUvDS",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 633.13,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-21T09:43:19.238Z",
+      "nume": "Utilizator Test",
+      "email": "test106@example.com"
+    },
+    {
+      "id": "pjof2Tsn76j",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 192.09,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-11-25T05:50:46.552Z",
+      "nume": "Utilizator Test",
+      "email": "test107@example.com"
+    },
+    {
+      "id": "eCvtGFh6r3X",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 312.11,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-18T01:57:09.172Z",
+      "nume": "Utilizator Test",
+      "email": "test108@example.com"
+    },
+    {
+      "id": "ueiRXq7zwVy",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 190.74,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-15T23:21:52.050Z",
+      "nume": "Utilizator Test",
+      "email": "test109@example.com"
+    },
+    {
+      "id": "pielc04Jn1k",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 166.65,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-23T02:42:04.534Z",
+      "nume": "Utilizator Test",
+      "email": "test110@example.com"
+    },
+    {
+      "id": "8UDT999IfU1",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 258.29,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-04-07T04:07:01.172Z",
+      "nume": "Utilizator Test",
+      "email": "test111@example.com"
+    },
+    {
+      "id": "j6etgNtM1fD",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 171.33,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-22T04:25:09.299Z",
+      "nume": "Utilizator Test",
+      "email": "test112@example.com"
+    },
+    {
+      "id": "ptwrJqv6j57",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 810.44,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-08T13:56:16.289Z",
+      "nume": "Utilizator Test",
+      "email": "test113@example.com"
+    },
+    {
+      "id": "WjIuydEq-mc",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 79.18,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-12-09T18:47:06.443Z",
+      "nume": "Utilizator Test",
+      "email": "test114@example.com"
+    },
+    {
+      "id": "FJ-ilS0xBhK",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 464.26,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-30T02:48:46.073Z",
+      "nume": "Utilizator Test",
+      "email": "test115@example.com"
+    },
+    {
+      "id": "ib_Zx5M6hcw",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 90.09,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-04-08T20:52:41.132Z",
+      "nume": "Utilizator Test",
+      "email": "test116@example.com"
+    },
+    {
+      "id": "PDGAmcZJuXo",
+      "tip_plata": "impozit_auto",
+      "suma": 432.37,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-01-21T16:21:25.454Z",
+      "nume": "Utilizator Test",
+      "email": "test117@example.com"
+    },
+    {
+      "id": "ol1WYyYjNGk",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 100.22,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-08T19:53:51.802Z",
+      "nume": "Utilizator Test",
+      "email": "test118@example.com"
+    },
+    {
+      "id": "jZ_mtMrE1Yw",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 88.62,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-28T11:38:47.636Z",
+      "nume": "Utilizator Test",
+      "email": "test119@example.com"
+    },
+    {
+      "id": "H3Vq3XGJOsH",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1199.99,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-06-07T11:19:59.163Z",
+      "nume": "Utilizator Test",
+      "email": "test120@example.com"
+    },
+    {
+      "id": "cTpdfs-fu2B",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 1711.46,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-02T11:55:16.855Z",
+      "nume": "Utilizator Test",
+      "email": "test121@example.com"
+    },
+    {
+      "id": "gLm6idEJce2",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 370.33,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-04-30T01:19:32.259Z",
+      "nume": "Utilizator Test",
+      "email": "test122@example.com"
+    },
+    {
+      "id": "plSBCAg7h3S",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 288.56,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-02-25T02:44:05.323Z",
+      "nume": "Utilizator Test",
+      "email": "test123@example.com"
+    },
+    {
+      "id": "b9Pf2BDRNA0",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 943.31,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-16T05:38:58.769Z",
+      "nume": "Utilizator Test",
+      "email": "test124@example.com"
+    },
+    {
+      "id": "Hn8XkdDfDwA",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 491.42,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-07-25T16:51:04.916Z",
+      "nume": "Utilizator Test",
+      "email": "test125@example.com"
+    },
+    {
+      "id": "9UPyuc52OAJ",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 733.19,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-09T07:55:25.483Z",
+      "nume": "Utilizator Test",
+      "email": "test126@example.com"
+    },
+    {
+      "id": "VXO2-U0uI8n",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 562.91,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-26T06:06:05.488Z",
+      "nume": "Utilizator Test",
+      "email": "test127@example.com"
+    },
+    {
+      "id": "VYGG3yBcseR",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 283.66,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-17T19:41:32.562Z",
+      "nume": "Utilizator Test",
+      "email": "test128@example.com"
+    },
+    {
+      "id": "E4oavyiZdWa",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 374.21,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-02T04:16:33.167Z",
+      "nume": "Utilizator Test",
+      "email": "test129@example.com"
+    },
+    {
+      "id": "Esnz97zIi9r",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 350.68,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-17T00:00:06.077Z",
+      "nume": "Utilizator Test",
+      "email": "test130@example.com"
+    },
+    {
+      "id": "aFFYeeJjvj-",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 847.11,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-31T23:43:44.454Z",
+      "nume": "Utilizator Test",
+      "email": "test131@example.com"
+    },
+    {
+      "id": "pPmcasPHV6X",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 133.8,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-05T13:26:07.869Z",
+      "nume": "Utilizator Test",
+      "email": "test132@example.com"
+    },
+    {
+      "id": "jpSdZ6V3YjE",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 103.89,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-04-26T12:45:00.384Z",
+      "nume": "Utilizator Test",
+      "email": "test133@example.com"
+    },
+    {
+      "id": "LGvVanHZs55",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 95.91,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-23T18:29:23.930Z",
+      "nume": "Utilizator Test",
+      "email": "test134@example.com"
+    },
+    {
+      "id": "40ZAe4j-fE8",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 737.03,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-18T13:06:27.481Z",
+      "nume": "Utilizator Test",
+      "email": "test135@example.com"
+    },
+    {
+      "id": "6S0hZMZXNEY",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 447.51,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-07-20T07:20:43.601Z",
+      "nume": "Utilizator Test",
+      "email": "test136@example.com"
+    },
+    {
+      "id": "FPsTRKy2O62",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 991.24,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-01-21T08:48:47.231Z",
+      "nume": "Utilizator Test",
+      "email": "test137@example.com"
+    },
+    {
+      "id": "RFPdQREIoyO",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 975.35,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-09-16T20:14:46.774Z",
+      "nume": "Utilizator Test",
+      "email": "test138@example.com"
+    },
+    {
+      "id": "W0bqKMc_pVE",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 272.44,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-30T12:31:55.080Z",
+      "nume": "Utilizator Test",
+      "email": "test139@example.com"
+    },
+    {
+      "id": "e_P72G9AOnX",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 448.66,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-09-28T01:55:55.868Z",
+      "nume": "Utilizator Test",
+      "email": "test140@example.com"
+    },
+    {
+      "id": "qQytKoQwZaJ",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 495.79,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-17T22:56:19.968Z",
+      "nume": "Utilizator Test",
+      "email": "test141@example.com"
+    },
+    {
+      "id": "vm3HF_TB9Cf",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 474.13,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-14T16:21:23.481Z",
+      "nume": "Utilizator Test",
+      "email": "test142@example.com"
+    },
+    {
+      "id": "qLLMeQY45tP",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 2287.58,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-23T06:58:27.119Z",
+      "nume": "Utilizator Test",
+      "email": "test143@example.com"
+    },
+    {
+      "id": "5aotZDTpkA-",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 652.6,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-12-14T05:26:04.773Z",
+      "nume": "Utilizator Test",
+      "email": "test144@example.com"
+    },
+    {
+      "id": "ekA24EzQE1X",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 235.66,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-06-10T22:28:24.752Z",
+      "nume": "Utilizator Test",
+      "email": "test145@example.com"
+    },
+    {
+      "id": "FutEv0Io6RU",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 670.31,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-09-18T06:51:38.430Z",
+      "nume": "Utilizator Test",
+      "email": "test146@example.com"
+    },
+    {
+      "id": "-J1g79-zmvJ",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 972.89,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-08-17T00:17:07.289Z",
+      "nume": "Utilizator Test",
+      "email": "test147@example.com"
+    },
+    {
+      "id": "Sz40unR9Du5",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 260,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-03T12:57:05.085Z",
+      "nume": "Utilizator Test",
+      "email": "test148@example.com"
+    },
+    {
+      "id": "5HRJtFVqWtc",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 396.49,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-10-13T11:06:08.279Z",
+      "nume": "Utilizator Test",
+      "email": "test149@example.com"
+    },
+    {
+      "id": "V1GWATMEavM",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 808.5,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-03-23T13:11:14.257Z",
+      "nume": "Utilizator Test",
+      "email": "test150@example.com"
+    },
+    {
+      "id": "adOqxjN57Vo",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 427.97,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-25T17:55:18.329Z",
+      "nume": "Utilizator Test",
+      "email": "test151@example.com"
+    },
+    {
+      "id": "twddbD5UcLV",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 405.99,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-12-14T18:25:03.589Z",
+      "nume": "Utilizator Test",
+      "email": "test152@example.com"
+    },
+    {
+      "id": "h3t5wmqDkFh",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 322.73,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-02T07:15:05.221Z",
+      "nume": "Utilizator Test",
+      "email": "test153@example.com"
+    },
+    {
+      "id": "EcwRA-jobUf",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1175.58,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-02T23:12:27.341Z",
+      "nume": "Utilizator Test",
+      "email": "test154@example.com"
+    },
+    {
+      "id": "T6sxoZk3bTN",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 478.21,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-05T16:15:23.688Z",
+      "nume": "Utilizator Test",
+      "email": "test155@example.com"
+    },
+    {
+      "id": "Gyy8cOXSHBv",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 185.6,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-04-14T21:05:12.458Z",
+      "nume": "Utilizator Test",
+      "email": "test156@example.com"
+    },
+    {
+      "id": "UXcQJn1RUfO",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1092.39,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-16T08:38:37.690Z",
+      "nume": "Utilizator Test",
+      "email": "test157@example.com"
+    },
+    {
+      "id": "C94fdZok44E",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 554.05,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-24T04:45:14.907Z",
+      "nume": "Utilizator Test",
+      "email": "test158@example.com"
+    },
+    {
+      "id": "irbhP4vm9mB",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 117.68,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-12T22:57:49.703Z",
+      "nume": "Utilizator Test",
+      "email": "test159@example.com"
+    },
+    {
+      "id": "nbrCeIfRbES",
+      "tip_plata": "impozit_auto",
+      "suma": 176.97,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-20T14:42:40.592Z",
+      "nume": "Utilizator Test",
+      "email": "test160@example.com"
+    },
+    {
+      "id": "YIvIRIo58SO",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 96.47,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-15T09:34:54.758Z",
+      "nume": "Utilizator Test",
+      "email": "test161@example.com"
+    },
+    {
+      "id": "Lr5szB26J1H",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 747.92,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-22T10:41:39.438Z",
+      "nume": "Utilizator Test",
+      "email": "test162@example.com"
+    },
+    {
+      "id": "VwYDDBifMGF",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1269.04,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-11T09:06:00.538Z",
+      "nume": "Utilizator Test",
+      "email": "test163@example.com"
+    },
+    {
+      "id": "rI4OmjOXMIy",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 207.08,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-24T18:33:15.678Z",
+      "nume": "Utilizator Test",
+      "email": "test164@example.com"
+    },
+    {
+      "id": "LxZHNMaLm11",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1000.3,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-07-03T14:39:57.629Z",
+      "nume": "Utilizator Test",
+      "email": "test165@example.com"
+    },
+    {
+      "id": "xROD7YbQPHK",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 771.12,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-01T00:15:39.560Z",
+      "nume": "Utilizator Test",
+      "email": "test166@example.com"
+    },
+    {
+      "id": "yL8_aULEOtR",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1416.55,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-06T15:34:03.038Z",
+      "nume": "Utilizator Test",
+      "email": "test167@example.com"
+    },
+    {
+      "id": "nSZNq6zJzQt",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 328.87,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-06T05:47:45.001Z",
+      "nume": "Utilizator Test",
+      "email": "test168@example.com"
+    },
+    {
+      "id": "9EOTBJPuQ7k",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 163.71,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-27T06:31:21.525Z",
+      "nume": "Utilizator Test",
+      "email": "test169@example.com"
+    },
+    {
+      "id": "ALhx37hG_qL",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1316.33,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-07-12T12:44:52.223Z",
+      "nume": "Utilizator Test",
+      "email": "test170@example.com"
+    },
+    {
+      "id": "D66peC8634X",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 161.82,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-10-13T09:21:01.659Z",
+      "nume": "Utilizator Test",
+      "email": "test171@example.com"
+    },
+    {
+      "id": "ygNI6HhtIX7",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 99.64,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-09-15T07:03:22.532Z",
+      "nume": "Utilizator Test",
+      "email": "test172@example.com"
+    },
+    {
+      "id": "6H0kmptbfrK",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 222.46,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-03-05T18:38:44.592Z",
+      "nume": "Utilizator Test",
+      "email": "test173@example.com"
+    },
+    {
+      "id": "OFGyXSAQeEW",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 344.85,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-03-19T08:46:37.742Z",
+      "nume": "Utilizator Test",
+      "email": "test174@example.com"
+    },
+    {
+      "id": "xY_4SEnLMul",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 142.29,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-10T07:34:48.952Z",
+      "nume": "Utilizator Test",
+      "email": "test175@example.com"
+    },
+    {
+      "id": "OUZtLkj2rn7",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 610.25,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-12T13:39:35.885Z",
+      "nume": "Utilizator Test",
+      "email": "test176@example.com"
+    },
+    {
+      "id": "ISI6t5pwekM",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 467.09,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-20T15:45:43.294Z",
+      "nume": "Utilizator Test",
+      "email": "test177@example.com"
+    },
+    {
+      "id": "WxSCu07o2jn",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 807.17,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-08T00:40:02.725Z",
+      "nume": "Utilizator Test",
+      "email": "test178@example.com"
+    },
+    {
+      "id": "7dxyIWUVmYK",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 935.32,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-04T00:43:46.662Z",
+      "nume": "Utilizator Test",
+      "email": "test179@example.com"
+    },
+    {
+      "id": "-qaM2h9b7QN",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 157.85,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-04-06T06:26:23.155Z",
+      "nume": "Utilizator Test",
+      "email": "test180@example.com"
+    },
+    {
+      "id": "fGxrIoY2kXQ",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 296.48,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-03-10T15:11:26.876Z",
+      "nume": "Utilizator Test",
+      "email": "test181@example.com"
+    },
+    {
+      "id": "E3xrMdVur8F",
+      "tip_plata": "impozit_auto",
+      "suma": 183.94,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-20T16:22:46.041Z",
+      "nume": "Utilizator Test",
+      "email": "test182@example.com"
+    },
+    {
+      "id": "kKQp0mm_Q_V",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 119.32,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-12-03T05:20:15.748Z",
+      "nume": "Utilizator Test",
+      "email": "test183@example.com"
+    },
+    {
+      "id": "po4hmIHtm3N",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 315.83,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-12-16T16:20:03.202Z",
+      "nume": "Utilizator Test",
+      "email": "test184@example.com"
+    },
+    {
+      "id": "TgRBPo2OiZu",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 2228.18,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-04T15:39:49.242Z",
+      "nume": "Utilizator Test",
+      "email": "test185@example.com"
+    },
+    {
+      "id": "l5DVJHtz380",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 955.81,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-20T14:49:19.697Z",
+      "nume": "Utilizator Test",
+      "email": "test186@example.com"
+    },
+    {
+      "id": "QXBjFe3hP3B",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 141.2,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-22T11:09:25.759Z",
+      "nume": "Utilizator Test",
+      "email": "test187@example.com"
+    },
+    {
+      "id": "ZxJfb8lNLFb",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 106.74,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-29T02:41:25.044Z",
+      "nume": "Utilizator Test",
+      "email": "test188@example.com"
+    },
+    {
+      "id": "EKaTufCQuki",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 777.12,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-01T04:23:44.284Z",
+      "nume": "Utilizator Test",
+      "email": "test189@example.com"
+    },
+    {
+      "id": "Vshk--VPxa8",
+      "tip_plata": "impozit_auto",
+      "suma": 2132.74,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-04-05T02:14:43.064Z",
+      "nume": "Utilizator Test",
+      "email": "test190@example.com"
+    },
+    {
+      "id": "EOsxSuuhPFv",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 72.99,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-13T21:56:11.045Z",
+      "nume": "Utilizator Test",
+      "email": "test191@example.com"
+    },
+    {
+      "id": "Zqg9bJdB536",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 269.27,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-04T20:45:34.357Z",
+      "nume": "Utilizator Test",
+      "email": "test192@example.com"
+    },
+    {
+      "id": "ExZc1IBIb-i",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 299.99,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-04-30T22:56:41.238Z",
+      "nume": "Utilizator Test",
+      "email": "test193@example.com"
+    },
+    {
+      "id": "6LGA9dMrkij",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 146.81,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-08T22:05:41.404Z",
+      "nume": "Utilizator Test",
+      "email": "test194@example.com"
+    },
+    {
+      "id": "ASkaGYX_WYm",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 131.94,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-03-05T14:45:30.704Z",
+      "nume": "Utilizator Test",
+      "email": "test195@example.com"
+    },
+    {
+      "id": "bKdbJg6qZ7r",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 518.62,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-09-06T18:41:59.396Z",
+      "nume": "Utilizator Test",
+      "email": "test196@example.com"
+    },
+    {
+      "id": "Kgfe6_BcCaA",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 454.7,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-07-23T22:56:44.497Z",
+      "nume": "Utilizator Test",
+      "email": "test197@example.com"
+    },
+    {
+      "id": "zJ4hg6Yih21",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 79.64,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-04T12:40:28.612Z",
+      "nume": "Utilizator Test",
+      "email": "test198@example.com"
+    },
+    {
+      "id": "xaOmTH3k4QW",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 112.92,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-04-14T13:04:44.094Z",
+      "nume": "Utilizator Test",
+      "email": "test199@example.com"
+    },
+    {
+      "id": "YpHfPm_H8BQ",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 287.8,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-10-09T22:41:27.953Z",
+      "nume": "Utilizator Test",
+      "email": "test200@example.com"
+    },
+    {
+      "id": "Hj7q4a4O1Ah",
+      "tip_plata": "impozit_auto",
+      "suma": 467.38,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-01T19:28:11.891Z",
+      "nume": "Utilizator Test",
+      "email": "test201@example.com"
+    },
+    {
+      "id": "Epay0j69YFk",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 135.97,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-09-26T10:27:33.583Z",
+      "nume": "Utilizator Test",
+      "email": "test202@example.com"
+    },
+    {
+      "id": "Agxs5tk29WX",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 385.5,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-07-13T22:23:50.240Z",
+      "nume": "Utilizator Test",
+      "email": "test203@example.com"
+    },
+    {
+      "id": "U1Gl0_K0tSl",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1233.14,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-16T02:12:18.992Z",
+      "nume": "Utilizator Test",
+      "email": "test204@example.com"
+    },
+    {
+      "id": "wAE59VLIm25",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 252.2,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-15T23:42:22.050Z",
+      "nume": "Utilizator Test",
+      "email": "test205@example.com"
+    },
+    {
+      "id": "Qlz_fns4mqY",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 598.07,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-17T16:17:26.656Z",
+      "nume": "Utilizator Test",
+      "email": "test206@example.com"
+    },
+    {
+      "id": "liq_ezIxg2A",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 696.41,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-18T04:56:05.724Z",
+      "nume": "Utilizator Test",
+      "email": "test207@example.com"
+    },
+    {
+      "id": "HIax_kGrehS",
+      "tip_plata": "impozit_auto",
+      "suma": 2138.9,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-11-29T02:54:02.191Z",
+      "nume": "Utilizator Test",
+      "email": "test208@example.com"
+    },
+    {
+      "id": "W0O1WNYriie",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 463.39,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-02T12:14:24.092Z",
+      "nume": "Utilizator Test",
+      "email": "test209@example.com"
+    },
+    {
+      "id": "5psOKoszJds",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 95.62,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-01-14T12:39:27.469Z",
+      "nume": "Utilizator Test",
+      "email": "test210@example.com"
+    },
+    {
+      "id": "_Zm3nr-lu4z",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 2275.95,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-07-04T01:57:40.667Z",
+      "nume": "Utilizator Test",
+      "email": "test211@example.com"
+    },
+    {
+      "id": "sE-F9_xkwFI",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 164.43,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-12-22T23:28:51.503Z",
+      "nume": "Utilizator Test",
+      "email": "test212@example.com"
+    },
+    {
+      "id": "ergtNxgv6Sp",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 312.2,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-06-09T20:17:09.609Z",
+      "nume": "Utilizator Test",
+      "email": "test213@example.com"
+    },
+    {
+      "id": "4kp_mHRhbP1",
+      "tip_plata": "impozit_auto",
+      "suma": 123.03,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-03-24T09:01:28.964Z",
+      "nume": "Utilizator Test",
+      "email": "test214@example.com"
+    },
+    {
+      "id": "Cc7Io_FbPcF",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 880.12,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-02-01T14:52:49.659Z",
+      "nume": "Utilizator Test",
+      "email": "test215@example.com"
+    },
+    {
+      "id": "0pZDQJoG1Hb",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 802.88,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-25T10:28:41.041Z",
+      "nume": "Utilizator Test",
+      "email": "test216@example.com"
+    },
+    {
+      "id": "DjvdghBBigQ",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 362,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-09-22T10:01:59.256Z",
+      "nume": "Utilizator Test",
+      "email": "test217@example.com"
+    },
+    {
+      "id": "3LdElnhW0vS",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 370.87,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-04T13:03:43.527Z",
+      "nume": "Utilizator Test",
+      "email": "test218@example.com"
+    },
+    {
+      "id": "cWG7zIpJDaX",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 566.69,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-16T19:55:23.136Z",
+      "nume": "Utilizator Test",
+      "email": "test219@example.com"
+    },
+    {
+      "id": "_UGqzOF2iwN",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 1054.02,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-08T03:45:20.422Z",
+      "nume": "Utilizator Test",
+      "email": "test220@example.com"
+    },
+    {
+      "id": "HwAPDyhp2hs",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 253.13,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-12T16:21:28.154Z",
+      "nume": "Utilizator Test",
+      "email": "test221@example.com"
+    },
+    {
+      "id": "MdyPPdVHkfn",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 960.06,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-24T21:56:58.601Z",
+      "nume": "Utilizator Test",
+      "email": "test222@example.com"
+    },
+    {
+      "id": "CxV-47X4gtS",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 284.18,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-30T13:04:15.925Z",
+      "nume": "Utilizator Test",
+      "email": "test223@example.com"
+    },
+    {
+      "id": "qVvI-1H3esx",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 255.49,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-21T04:19:38.766Z",
+      "nume": "Utilizator Test",
+      "email": "test224@example.com"
+    },
+    {
+      "id": "3PuH0U9J8xz",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 133.66,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-03-06T06:21:47.906Z",
+      "nume": "Utilizator Test",
+      "email": "test225@example.com"
+    },
+    {
+      "id": "Rbw4rfK9pVn",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 92.25,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-07-15T22:58:35.158Z",
+      "nume": "Utilizator Test",
+      "email": "test226@example.com"
+    },
+    {
+      "id": "Hon1IQ805jQ",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 2150.48,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-25T03:18:59.338Z",
+      "nume": "Utilizator Test",
+      "email": "test227@example.com"
+    },
+    {
+      "id": "_w1WE6ZtZTM",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1256.73,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-23T10:54:03.239Z",
+      "nume": "Utilizator Test",
+      "email": "test228@example.com"
+    },
+    {
+      "id": "80nnz3oOJx-",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 407.69,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-03-26T19:43:03.889Z",
+      "nume": "Utilizator Test",
+      "email": "test229@example.com"
+    },
+    {
+      "id": "Thl6rSGS8Ui",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 439.06,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-19T21:39:14.557Z",
+      "nume": "Utilizator Test",
+      "email": "test230@example.com"
+    },
+    {
+      "id": "EhrST80BBbQ",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 448.92,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-29T20:35:33.668Z",
+      "nume": "Utilizator Test",
+      "email": "test231@example.com"
+    },
+    {
+      "id": "fwTsm9U9uAv",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1399.09,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-01-22T13:35:21.125Z",
+      "nume": "Utilizator Test",
+      "email": "test232@example.com"
+    },
+    {
+      "id": "TkKheiAHK82",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 514.61,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-10T02:51:01.877Z",
+      "nume": "Utilizator Test",
+      "email": "test233@example.com"
+    },
+    {
+      "id": "CRGhz_KGGBA",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 547.47,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-09T07:26:37.230Z",
+      "nume": "Utilizator Test",
+      "email": "test234@example.com"
+    },
+    {
+      "id": "xijPJ0YeRIM",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 174.21,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-23T11:06:42.620Z",
+      "nume": "Utilizator Test",
+      "email": "test235@example.com"
+    },
+    {
+      "id": "twBcyfyMtq5",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 105.32,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-07T23:39:52.806Z",
+      "nume": "Utilizator Test",
+      "email": "test236@example.com"
+    },
+    {
+      "id": "-bLSQXEEpku",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 537.92,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-14T16:31:18.142Z",
+      "nume": "Utilizator Test",
+      "email": "test237@example.com"
+    },
+    {
+      "id": "cnVUBz7a9Zf",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 486.58,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-03-25T20:00:09.356Z",
+      "nume": "Utilizator Test",
+      "email": "test238@example.com"
+    },
+    {
+      "id": "3_pYy5mUu7t",
+      "tip_plata": "impozit_auto",
+      "suma": 186.42,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-08-12T05:34:02.486Z",
+      "nume": "Utilizator Test",
+      "email": "test239@example.com"
+    },
+    {
+      "id": "1ECd90xoBDz",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1165.81,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-12T18:48:02.921Z",
+      "nume": "Utilizator Test",
+      "email": "test240@example.com"
+    },
+    {
+      "id": "KBGlEXVYyGb",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 241.71,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-02-25T23:17:26.435Z",
+      "nume": "Utilizator Test",
+      "email": "test241@example.com"
+    },
+    {
+      "id": "8z8mtB12D4A",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 507.94,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-08-01T00:38:04.265Z",
+      "nume": "Utilizator Test",
+      "email": "test242@example.com"
+    },
+    {
+      "id": "h-l-FD1zNJT",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 551.29,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-14T15:13:19.147Z",
+      "nume": "Utilizator Test",
+      "email": "test243@example.com"
+    },
+    {
+      "id": "VkcJFFbvnrF",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 316.41,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-02T17:54:39.737Z",
+      "nume": "Utilizator Test",
+      "email": "test244@example.com"
+    },
+    {
+      "id": "2ui8O5VCeH1",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 364.9,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-06-09T00:32:12.356Z",
+      "nume": "Utilizator Test",
+      "email": "test245@example.com"
+    },
+    {
+      "id": "4AeA0wItEV8",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 349.75,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-06-15T22:43:17.512Z",
+      "nume": "Utilizator Test",
+      "email": "test246@example.com"
+    },
+    {
+      "id": "jOKqiT_WCE2",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 480.4,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-04-17T03:33:48.573Z",
+      "nume": "Utilizator Test",
+      "email": "test247@example.com"
+    },
+    {
+      "id": "j0Sf0f2haLt",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 131.85,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-10-19T13:48:33.182Z",
+      "nume": "Utilizator Test",
+      "email": "test248@example.com"
+    },
+    {
+      "id": "ZQb7YbvPXmN",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 316.8,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-01-07T02:10:52.012Z",
+      "nume": "Utilizator Test",
+      "email": "test249@example.com"
+    },
+    {
+      "id": "TY7_b-rH6cE",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 841.27,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-04-29T03:32:01.342Z",
+      "nume": "Utilizator Test",
+      "email": "test250@example.com"
+    },
+    {
+      "id": "Fly-S8d7Vg1",
+      "tip_plata": "impozit_auto",
+      "suma": 2310.51,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-11-16T18:40:56.441Z",
+      "nume": "Utilizator Test",
+      "email": "test251@example.com"
+    },
+    {
+      "id": "CIDSkOTX7AM",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 64.69,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-12T23:57:47.563Z",
+      "nume": "Utilizator Test",
+      "email": "test252@example.com"
+    },
+    {
+      "id": "upM13yA7QpF",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 126.13,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-22T08:19:00.365Z",
+      "nume": "Utilizator Test",
+      "email": "test253@example.com"
+    },
+    {
+      "id": "3dih5kZPREl",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 484.8,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-17T17:00:53.478Z",
+      "nume": "Utilizator Test",
+      "email": "test254@example.com"
+    },
+    {
+      "id": "YaczZAooJvk",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 326.72,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-03T14:56:49.123Z",
+      "nume": "Utilizator Test",
+      "email": "test255@example.com"
+    },
+    {
+      "id": "yFwk6onGoAj1",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 229.58,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-02-09T23:05:14.316Z",
+      "nume": "Utilizator Test",
+      "email": "test256@example.com"
+    },
+    {
+      "id": "B_AtWhlr8lHl",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 776.48,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-11-27T02:43:38.277Z",
+      "nume": "Utilizator Test",
+      "email": "test257@example.com"
+    },
+    {
+      "id": "hP2Js31yvfZB",
+      "tip_plata": "impozit_auto",
+      "suma": 346.71,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-09-19T05:47:09.316Z",
+      "nume": "Utilizator Test",
+      "email": "test258@example.com"
+    },
+    {
+      "id": "9EsG6h2Ou5Cg",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1042.49,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-15T09:29:58.511Z",
+      "nume": "Utilizator Test",
+      "email": "test259@example.com"
+    },
+    {
+      "id": "9biPgZkfLY8c",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 270.23,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-01-04T16:55:23.357Z",
+      "nume": "Utilizator Test",
+      "email": "test260@example.com"
+    },
+    {
+      "id": "m00EOxSr28Bw",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 373.65,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-02T16:15:42.780Z",
+      "nume": "Utilizator Test",
+      "email": "test261@example.com"
+    },
+    {
+      "id": "mVqMmfB2CjKR",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 606.27,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-08-06T04:58:06.856Z",
+      "nume": "Utilizator Test",
+      "email": "test262@example.com"
+    },
+    {
+      "id": "ZCNHzwnd228l",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 235.83,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-05T01:50:28.201Z",
+      "nume": "Utilizator Test",
+      "email": "test263@example.com"
+    },
+    {
+      "id": "IlihG316v54D",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 419.66,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-07-18T22:37:38.820Z",
+      "nume": "Utilizator Test",
+      "email": "test264@example.com"
+    },
+    {
+      "id": "dwtohAq5omR9",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 416.22,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-21T05:17:24.475Z",
+      "nume": "Utilizator Test",
+      "email": "test265@example.com"
+    },
+    {
+      "id": "OYHANXF0p5Nf",
+      "tip_plata": "impozit_auto",
+      "suma": 265.5,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-03-10T13:21:53.502Z",
+      "nume": "Utilizator Test",
+      "email": "test266@example.com"
+    },
+    {
+      "id": "BjShPFXksPml",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 566.61,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-04T20:15:24.854Z",
+      "nume": "Utilizator Test",
+      "email": "test267@example.com"
+    },
+    {
+      "id": "z9-UtpiJQkwN",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 137.66,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-02T17:25:09.038Z",
+      "nume": "Utilizator Test",
+      "email": "test268@example.com"
+    },
+    {
+      "id": "u5mJ-EZmuuC3",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 858.09,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-10-11T03:27:34.265Z",
+      "nume": "Utilizator Test",
+      "email": "test269@example.com"
+    },
+    {
+      "id": "8K9aks-Ahd78",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 481.79,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-26T08:42:12.056Z",
+      "nume": "Utilizator Test",
+      "email": "test270@example.com"
+    },
+    {
+      "id": "xN_coQORJhCq",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 195.87,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-06-29T10:05:51.109Z",
+      "nume": "Utilizator Test",
+      "email": "test271@example.com"
+    },
+    {
+      "id": "6Cs6a6_mn1E_",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 604.3,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-06-29T13:40:14.430Z",
+      "nume": "Utilizator Test",
+      "email": "test272@example.com"
+    },
+    {
+      "id": "FOU7N3UAMnI7",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 953.02,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-15T09:48:37.070Z",
+      "nume": "Utilizator Test",
+      "email": "test273@example.com"
+    },
+    {
+      "id": "d1XVQBaAP4WX",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 71.41,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-25T13:08:07.171Z",
+      "nume": "Utilizator Test",
+      "email": "test274@example.com"
+    },
+    {
+      "id": "KNRBa-SxjqwJ",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 252.18,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-07-10T08:56:19.867Z",
+      "nume": "Utilizator Test",
+      "email": "test275@example.com"
+    },
+    {
+      "id": "n2ngOXTsFbuu",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 191.91,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-21T14:51:04.468Z",
+      "nume": "Utilizator Test",
+      "email": "test276@example.com"
+    },
+    {
+      "id": "OjyNMbJMyXjL",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 108.83,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-14T17:50:11.644Z",
+      "nume": "Utilizator Test",
+      "email": "test277@example.com"
+    },
+    {
+      "id": "OhyjuRMpiz47",
+      "tip_plata": "impozit_auto",
+      "suma": 2262.62,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-04-02T06:29:30.511Z",
+      "nume": "Utilizator Test",
+      "email": "test278@example.com"
+    },
+    {
+      "id": "5AmAZn3csQdD",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 790.05,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-11T07:07:24.933Z",
+      "nume": "Utilizator Test",
+      "email": "test279@example.com"
+    },
+    {
+      "id": "LpqNASRALFVP",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 654.89,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-08-02T12:53:15.129Z",
+      "nume": "Utilizator Test",
+      "email": "test280@example.com"
+    },
+    {
+      "id": "clpKh8OtfrtT",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 109.1,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-19T18:35:37.745Z",
+      "nume": "Utilizator Test",
+      "email": "test281@example.com"
+    },
+    {
+      "id": "FRkUHweaR8oM",
+      "tip_plata": "impozit_auto",
+      "suma": 1104.39,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-06T05:33:20.758Z",
+      "nume": "Utilizator Test",
+      "email": "test282@example.com"
+    },
+    {
+      "id": "pKTGg3uYZhVa",
+      "tip_plata": "impozit_auto",
+      "suma": 464.43,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-12T00:32:39.035Z",
+      "nume": "Utilizator Test",
+      "email": "test283@example.com"
+    },
+    {
+      "id": "9NykObm9s_EA",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 405.06,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-12-14T07:04:47.488Z",
+      "nume": "Utilizator Test",
+      "email": "test284@example.com"
+    },
+    {
+      "id": "kcRIYm17cDT6",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 674.03,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-12T12:10:56.974Z",
+      "nume": "Utilizator Test",
+      "email": "test285@example.com"
+    },
+    {
+      "id": "HN1JRBcJGIai",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1145.92,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-08-28T05:40:05.133Z",
+      "nume": "Utilizator Test",
+      "email": "test286@example.com"
+    },
+    {
+      "id": "t_RMgt1Go6nw",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 233.21,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-10-13T17:00:00.179Z",
+      "nume": "Utilizator Test",
+      "email": "test287@example.com"
+    },
+    {
+      "id": "B3qKabMeqSk3",
+      "tip_plata": "impozit_auto",
+      "suma": 2419,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-19T05:07:20.358Z",
+      "nume": "Utilizator Test",
+      "email": "test288@example.com"
+    },
+    {
+      "id": "HqWsSqkPOp8U",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 189.65,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-03-03T12:36:52.086Z",
+      "nume": "Utilizator Test",
+      "email": "test289@example.com"
+    },
+    {
+      "id": "VTJ5pIQrxQc7",
+      "tip_plata": "impozit_auto",
+      "suma": 293.07,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-09T18:49:20.456Z",
+      "nume": "Utilizator Test",
+      "email": "test290@example.com"
+    },
+    {
+      "id": "3ipXIVDK4Ekd",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 133.66,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-03-16T05:53:39.082Z",
+      "nume": "Utilizator Test",
+      "email": "test291@example.com"
+    },
+    {
+      "id": "QRxpLkSibaw0",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 318.68,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-07-06T04:39:36.355Z",
+      "nume": "Utilizator Test",
+      "email": "test292@example.com"
+    },
+    {
+      "id": "DhC5N7t0wnub",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 674.83,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-28T00:44:35.834Z",
+      "nume": "Utilizator Test",
+      "email": "test293@example.com"
+    },
+    {
+      "id": "bYMDa-p6Zmc9",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 170.96,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-18T03:56:36.073Z",
+      "nume": "Utilizator Test",
+      "email": "test294@example.com"
+    },
+    {
+      "id": "3paajFadUf2j",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 265.16,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-10T15:57:10.239Z",
+      "nume": "Utilizator Test",
+      "email": "test295@example.com"
+    },
+    {
+      "id": "nlnXYby8hLib",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 504.19,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-01-28T13:59:23.023Z",
+      "nume": "Utilizator Test",
+      "email": "test296@example.com"
+    },
+    {
+      "id": "YqpEaK57ZUSt",
+      "tip_plata": "impozit_auto",
+      "suma": 272.88,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-04-17T18:51:39.492Z",
+      "nume": "Utilizator Test",
+      "email": "test297@example.com"
+    },
+    {
+      "id": "Ng5jaSjZvOOm",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 1851.76,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-29T12:20:34.309Z",
+      "nume": "Utilizator Test",
+      "email": "test298@example.com"
+    },
+    {
+      "id": "Ez-Sb5aZHomO",
+      "tip_plata": "impozit_auto",
+      "suma": 2257.69,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-12-19T02:16:06.884Z",
+      "nume": "Utilizator Test",
+      "email": "test299@example.com"
+    },
+    {
+      "id": "0hVpaNiLudxK",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 375.18,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-07-31T05:18:30.873Z",
+      "nume": "Utilizator Test",
+      "email": "test300@example.com"
+    },
+    {
+      "id": "8nA_YX2INLQn",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 200.52,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-06-11T22:59:54.071Z",
+      "nume": "Utilizator Test",
+      "email": "test301@example.com"
+    },
+    {
+      "id": "F9b8QjLSSxW4",
+      "tip_plata": "impozit_auto",
+      "suma": 815.11,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-09-01T10:46:42.705Z",
+      "nume": "Utilizator Test",
+      "email": "test302@example.com"
+    },
+    {
+      "id": "VQwaMhz2h4VE",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 123.94,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-06-23T02:33:45.763Z",
+      "nume": "Utilizator Test",
+      "email": "test303@example.com"
+    },
+    {
+      "id": "gonCHkXsYDyG",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 148.35,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-09T23:20:27.777Z",
+      "nume": "Utilizator Test",
+      "email": "test304@example.com"
+    },
+    {
+      "id": "AwIkVjIykDgE",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 453.3,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-12T04:38:43.069Z",
+      "nume": "Utilizator Test",
+      "email": "test305@example.com"
+    },
+    {
+      "id": "ThHksQ1CvYX0",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 261.7,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-07-13T20:39:04.865Z",
+      "nume": "Utilizator Test",
+      "email": "test306@example.com"
+    },
+    {
+      "id": "gfBdn-sPp0iz",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 923.61,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-09-15T17:14:46.609Z",
+      "nume": "Utilizator Test",
+      "email": "test307@example.com"
+    },
+    {
+      "id": "fHz35g3rRZ6q",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 372.68,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-19T17:05:52.803Z",
+      "nume": "Utilizator Test",
+      "email": "test308@example.com"
+    },
+    {
+      "id": "MApkPUN7kChy",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 134.08,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-12-18T13:53:25.366Z",
+      "nume": "Utilizator Test",
+      "email": "test309@example.com"
+    },
+    {
+      "id": "cZpRMDwSHQYe",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 452.38,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-14T15:06:53.007Z",
+      "nume": "Utilizator Test",
+      "email": "test310@example.com"
+    },
+    {
+      "id": "ARS2Io33p-hR",
+      "tip_plata": "impozit_auto",
+      "suma": 2418.01,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-30T04:02:55.804Z",
+      "nume": "Utilizator Test",
+      "email": "test311@example.com"
+    },
+    {
+      "id": "KSbCCwnv2n_E",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 454.51,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-01-08T12:57:06.170Z",
+      "nume": "Utilizator Test",
+      "email": "test312@example.com"
+    },
+    {
+      "id": "lN381blAkqSF",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 693.01,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-12-30T19:19:19.699Z",
+      "nume": "Utilizator Test",
+      "email": "test313@example.com"
+    },
+    {
+      "id": "mKxgYg_XJwoJ",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 433.76,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-09-21T13:53:32.125Z",
+      "nume": "Utilizator Test",
+      "email": "test314@example.com"
+    },
+    {
+      "id": "yzoJiVlefR36",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 831.06,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-30T22:10:42.146Z",
+      "nume": "Utilizator Test",
+      "email": "test315@example.com"
+    },
+    {
+      "id": "BSzdiMQSd_DH",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 263.39,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-03T14:38:55.147Z",
+      "nume": "Utilizator Test",
+      "email": "test316@example.com"
+    },
+    {
+      "id": "1cHTldAAhpmO",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 333.36,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-03-23T05:49:01.946Z",
+      "nume": "Utilizator Test",
+      "email": "test317@example.com"
+    },
+    {
+      "id": "GLf9vGmkicye",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 344.5,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-02T03:50:17.801Z",
+      "nume": "Utilizator Test",
+      "email": "test318@example.com"
+    },
+    {
+      "id": "OJNp3Q9-hETa",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 606.71,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-16T23:41:54.831Z",
+      "nume": "Utilizator Test",
+      "email": "test319@example.com"
+    },
+    {
+      "id": "xZKG87GVp3FH",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 603.84,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-03-16T04:17:40.303Z",
+      "nume": "Utilizator Test",
+      "email": "test320@example.com"
+    },
+    {
+      "id": "jaxV_12OAL-y",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 276.52,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-23T22:09:44.803Z",
+      "nume": "Utilizator Test",
+      "email": "test321@example.com"
+    },
+    {
+      "id": "ecLueKe6R5Wp",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 190.13,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-31T12:16:02.929Z",
+      "nume": "Utilizator Test",
+      "email": "test322@example.com"
+    },
+    {
+      "id": "E4lYoy2xqx0q",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 184.38,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-02T03:32:44.965Z",
+      "nume": "Utilizator Test",
+      "email": "test323@example.com"
+    },
+    {
+      "id": "VrNoaQhnRTas",
+      "tip_plata": "impozit_auto",
+      "suma": 1835.61,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-23T10:19:39.681Z",
+      "nume": "Utilizator Test",
+      "email": "test324@example.com"
+    },
+    {
+      "id": "cIHALC9dHovO",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 1148.23,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-03-16T18:17:11.149Z",
+      "nume": "Utilizator Test",
+      "email": "test325@example.com"
+    },
+    {
+      "id": "JTib2f9z50-s",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 208.12,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-06-27T16:37:27.612Z",
+      "nume": "Utilizator Test",
+      "email": "test326@example.com"
+    },
+    {
+      "id": "Ulc8X72ZbmIo",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 406.33,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-24T09:17:56.061Z",
+      "nume": "Utilizator Test",
+      "email": "test327@example.com"
+    },
+    {
+      "id": "NmNboPTzIi11",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 850.49,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-08T22:34:04.547Z",
+      "nume": "Utilizator Test",
+      "email": "test328@example.com"
+    },
+    {
+      "id": "9EOd8wPzMb1D",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 949.6,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-11-25T12:17:56.077Z",
+      "nume": "Utilizator Test",
+      "email": "test329@example.com"
+    },
+    {
+      "id": "Jn2jEJRtfIaY",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 214.21,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-01-12T18:01:28.383Z",
+      "nume": "Utilizator Test",
+      "email": "test330@example.com"
+    },
+    {
+      "id": "SHRcE7i-NcrX",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 2487.6,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-09T15:50:46.681Z",
+      "nume": "Utilizator Test",
+      "email": "test331@example.com"
+    },
+    {
+      "id": "gDeBvMtncqaI",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 657.26,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-07-09T16:45:13.995Z",
+      "nume": "Utilizator Test",
+      "email": "test332@example.com"
+    },
+    {
+      "id": "cnGHU2c027NV",
+      "tip_plata": "impozit_auto",
+      "suma": 484.35,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-25T03:49:58.123Z",
+      "nume": "Utilizator Test",
+      "email": "test333@example.com"
+    },
+    {
+      "id": "W6j99mVi9JNT",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 450.93,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-20T22:52:22.523Z",
+      "nume": "Utilizator Test",
+      "email": "test334@example.com"
+    },
+    {
+      "id": "EBR_SzMgy_Vx",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1356.46,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-12-17T04:41:41.284Z",
+      "nume": "Utilizator Test",
+      "email": "test335@example.com"
+    },
+    {
+      "id": "nnSaQl-Ab7Kd",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 670.61,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-02-10T05:55:51.761Z",
+      "nume": "Utilizator Test",
+      "email": "test336@example.com"
+    },
+    {
+      "id": "Au7N6s-GhTHJ",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 2114.22,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-22T06:43:33.594Z",
+      "nume": "Utilizator Test",
+      "email": "test337@example.com"
+    },
+    {
+      "id": "kzni7xJctrns",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 1179.66,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-06-16T18:43:41.941Z",
+      "nume": "Utilizator Test",
+      "email": "test338@example.com"
+    },
+    {
+      "id": "tof5QelqOtNQ",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 138.25,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-04-20T09:01:35.032Z",
+      "nume": "Utilizator Test",
+      "email": "test339@example.com"
+    },
+    {
+      "id": "HtG-3RZnHQ3Y",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 362.69,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-04-09T16:19:49.959Z",
+      "nume": "Utilizator Test",
+      "email": "test340@example.com"
+    },
+    {
+      "id": "DpXbyeEH74PU",
+      "tip_plata": "impozit_auto",
+      "suma": 439.4,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-01-20T07:28:40.002Z",
+      "nume": "Utilizator Test",
+      "email": "test341@example.com"
+    },
+    {
+      "id": "VLUkJi-al6B9",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 453.33,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-31T00:39:07.103Z",
+      "nume": "Utilizator Test",
+      "email": "test342@example.com"
+    },
+    {
+      "id": "BWbTGztEkw1_",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 177.61,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-08-03T16:44:57.653Z",
+      "nume": "Utilizator Test",
+      "email": "test343@example.com"
+    },
+    {
+      "id": "OFN3XfiaMc-a",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 230.91,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-10-19T16:54:10.616Z",
+      "nume": "Utilizator Test",
+      "email": "test344@example.com"
+    },
+    {
+      "id": "poJvihz_4w3M",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 844.71,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-08T03:34:19.947Z",
+      "nume": "Utilizator Test",
+      "email": "test345@example.com"
+    },
+    {
+      "id": "rKyjHJKkH0Wn",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 331.85,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-16T07:52:23.891Z",
+      "nume": "Utilizator Test",
+      "email": "test346@example.com"
+    },
+    {
+      "id": "4_ggxGE3WLKD",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 61.19,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-23T20:41:23.765Z",
+      "nume": "Utilizator Test",
+      "email": "test347@example.com"
+    },
+    {
+      "id": "oyItpc6d10JA",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 870.06,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-09-22T18:28:55.845Z",
+      "nume": "Utilizator Test",
+      "email": "test348@example.com"
+    },
+    {
+      "id": "6OFsgjKoZMsW",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 652.26,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-11-07T16:42:39.687Z",
+      "nume": "Utilizator Test",
+      "email": "test349@example.com"
+    },
+    {
+      "id": "B1mR7Y1Wlylg",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 774.83,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-11T10:22:53.671Z",
+      "nume": "Utilizator Test",
+      "email": "test350@example.com"
+    },
+    {
+      "id": "HZH4Me-yU6LH",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 506.25,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-03-31T15:22:08.464Z",
+      "nume": "Utilizator Test",
+      "email": "test351@example.com"
+    },
+    {
+      "id": "62c_0rwhUIdf",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 712.61,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-04-24T19:53:51.185Z",
+      "nume": "Utilizator Test",
+      "email": "test352@example.com"
+    },
+    {
+      "id": "ZkxWIvo2nHKh",
+      "tip_plata": "impozit_auto",
+      "suma": 308.34,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-01-24T09:34:08.411Z",
+      "nume": "Utilizator Test",
+      "email": "test353@example.com"
+    },
+    {
+      "id": "C1g2jc0SwRuH",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1127.78,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-12-12T18:35:24.567Z",
+      "nume": "Utilizator Test",
+      "email": "test354@example.com"
+    },
+    {
+      "id": "aPxoKlrI8w1W",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 722.76,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-14T21:48:28.365Z",
+      "nume": "Utilizator Test",
+      "email": "test355@example.com"
+    },
+    {
+      "id": "MYDtoVowVZeN",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 457.42,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-08-31T09:09:25.644Z",
+      "nume": "Utilizator Test",
+      "email": "test356@example.com"
+    },
+    {
+      "id": "qyQ2aC3eiKxM",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 230.41,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-17T07:32:09.784Z",
+      "nume": "Utilizator Test",
+      "email": "test357@example.com"
+    },
+    {
+      "id": "D5G7cKN4DAL5",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 835.92,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-02T16:37:41.525Z",
+      "nume": "Utilizator Test",
+      "email": "test358@example.com"
+    },
+    {
+      "id": "3hPWiQ4kLGUT",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 354.2,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-10T22:29:02.854Z",
+      "nume": "Utilizator Test",
+      "email": "test359@example.com"
+    },
+    {
+      "id": "eG3ZldhHxDA4",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 554.97,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-04T08:56:28.649Z",
+      "nume": "Utilizator Test",
+      "email": "test360@example.com"
+    },
+    {
+      "id": "O6miT7zjlk_7",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 2056.29,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-25T15:34:18.266Z",
+      "nume": "Utilizator Test",
+      "email": "test361@example.com"
+    },
+    {
+      "id": "OPTq-CDPDJM9",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 814.58,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-07-25T17:35:15.630Z",
+      "nume": "Utilizator Test",
+      "email": "test362@example.com"
+    },
+    {
+      "id": "piV6nRJ0fppx",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 510.67,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-04T04:40:28.309Z",
+      "nume": "Utilizator Test",
+      "email": "test363@example.com"
+    },
+    {
+      "id": "4vzsCvDCjFhS",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 326.94,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-10-31T14:37:07.818Z",
+      "nume": "Utilizator Test",
+      "email": "test364@example.com"
+    },
+    {
+      "id": "KPy-ozJEM_eN",
+      "tip_plata": "impozit_auto",
+      "suma": 289.44,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-15T13:29:46.158Z",
+      "nume": "Utilizator Test",
+      "email": "test365@example.com"
+    },
+    {
+      "id": "6GFe0CQxmNzW",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 603.25,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-04-03T10:04:48.831Z",
+      "nume": "Utilizator Test",
+      "email": "test366@example.com"
+    },
+    {
+      "id": "YdXT1F781v9h",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 430.82,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-08-07T20:58:39.832Z",
+      "nume": "Utilizator Test",
+      "email": "test367@example.com"
+    },
+    {
+      "id": "O1ALoMNipIzz",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 1027.99,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-09-20T23:52:40.722Z",
+      "nume": "Utilizator Test",
+      "email": "test368@example.com"
+    },
+    {
+      "id": "ixrgO1RJ5Lk_",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 270.64,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-03-18T10:18:55.550Z",
+      "nume": "Utilizator Test",
+      "email": "test369@example.com"
+    },
+    {
+      "id": "QeABmN_1C1xs",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 234.74,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-03T05:49:49.411Z",
+      "nume": "Utilizator Test",
+      "email": "test370@example.com"
+    },
+    {
+      "id": "xW7l390Nd9F7",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 685.79,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-07-28T17:05:34.973Z",
+      "nume": "Utilizator Test",
+      "email": "test371@example.com"
+    },
+    {
+      "id": "sUhENp7-eCQz",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 359.22,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-30T13:15:43.327Z",
+      "nume": "Utilizator Test",
+      "email": "test372@example.com"
+    },
+    {
+      "id": "8wuV5Iuam_-w",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 834.74,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-14T00:45:11.260Z",
+      "nume": "Utilizator Test",
+      "email": "test373@example.com"
+    },
+    {
+      "id": "5B0-kgV0XuUM",
+      "tip_plata": "impozit_auto",
+      "suma": 350.3,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-03T07:17:29.135Z",
+      "nume": "Utilizator Test",
+      "email": "test374@example.com"
+    },
+    {
+      "id": "jsQ67tsGi4VQ",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 342.15,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-12-14T11:10:52.375Z",
+      "nume": "Utilizator Test",
+      "email": "test375@example.com"
+    },
+    {
+      "id": "SLEfNGzccSEN",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 213.59,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-30T06:32:34.077Z",
+      "nume": "Utilizator Test",
+      "email": "test376@example.com"
+    },
+    {
+      "id": "Jz-TnmKNmoI4",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 89.12,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-04-04T10:44:32.673Z",
+      "nume": "Utilizator Test",
+      "email": "test377@example.com"
+    },
+    {
+      "id": "XS5OU_NaSCnf",
+      "tip_plata": "impozit_auto",
+      "suma": 401.02,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-03T05:46:01.438Z",
+      "nume": "Utilizator Test",
+      "email": "test378@example.com"
+    },
+    {
+      "id": "u3PBvvZbqrVe",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 914.78,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-08-27T11:16:27.868Z",
+      "nume": "Utilizator Test",
+      "email": "test379@example.com"
+    },
+    {
+      "id": "795ZRE_8bjro",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 618.81,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-12T02:04:24.790Z",
+      "nume": "Utilizator Test",
+      "email": "test380@example.com"
+    },
+    {
+      "id": "nY4mFXn9qkEh",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 193.46,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-06-20T09:23:22.641Z",
+      "nume": "Utilizator Test",
+      "email": "test381@example.com"
+    },
+    {
+      "id": "bYr_h3zStzyS",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 551.44,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-06-28T02:09:44.849Z",
+      "nume": "Utilizator Test",
+      "email": "test382@example.com"
+    },
+    {
+      "id": "ojkmljGkNR0a",
+      "tip_plata": "impozit_auto",
+      "suma": 258.13,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-12T00:11:08.469Z",
+      "nume": "Utilizator Test",
+      "email": "test383@example.com"
+    },
+    {
+      "id": "fsZ2HX_7DrUd",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 85.75,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-02-13T10:49:56.942Z",
+      "nume": "Utilizator Test",
+      "email": "test384@example.com"
+    },
+    {
+      "id": "98Hl-_ooUanV",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 759.67,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-05T04:59:14.311Z",
+      "nume": "Utilizator Test",
+      "email": "test385@example.com"
+    },
+    {
+      "id": "0NjaaakuTLKn",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1138.36,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-27T21:16:01.364Z",
+      "nume": "Utilizator Test",
+      "email": "test386@example.com"
+    },
+    {
+      "id": "FFXs1ZwWWgLH",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 69.5,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-15T13:48:19.200Z",
+      "nume": "Utilizator Test",
+      "email": "test387@example.com"
+    },
+    {
+      "id": "uQW1P53_Ko10",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1297.39,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-03-27T13:44:38.915Z",
+      "nume": "Utilizator Test",
+      "email": "test388@example.com"
+    },
+    {
+      "id": "6c5xZi-y-tEu",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 416.61,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-02-11T09:22:51.549Z",
+      "nume": "Utilizator Test",
+      "email": "test389@example.com"
+    },
+    {
+      "id": "-pwW8mK0PyVY",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 867.87,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-04-14T02:09:54.225Z",
+      "nume": "Utilizator Test",
+      "email": "test390@example.com"
+    },
+    {
+      "id": "Tx4V31pf03PS",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 427.35,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-01-23T02:59:07.159Z",
+      "nume": "Utilizator Test",
+      "email": "test391@example.com"
+    },
+    {
+      "id": "zMEfaH49yH_R",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 215.15,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-04T02:54:21.606Z",
+      "nume": "Utilizator Test",
+      "email": "test392@example.com"
+    },
+    {
+      "id": "B04HGRJFjYa2",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 498.12,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-25T14:09:13.401Z",
+      "nume": "Utilizator Test",
+      "email": "test393@example.com"
+    },
+    {
+      "id": "yo2-CXopFTUi",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 2383.56,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-04T14:24:14.660Z",
+      "nume": "Utilizator Test",
+      "email": "test394@example.com"
+    },
+    {
+      "id": "P6GMKEDibOx8",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 429.53,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-28T01:00:54.693Z",
+      "nume": "Utilizator Test",
+      "email": "test395@example.com"
+    },
+    {
+      "id": "_af41HC2fz6s",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 322.97,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-01-02T22:32:04.795Z",
+      "nume": "Utilizator Test",
+      "email": "test396@example.com"
+    },
+    {
+      "id": "-sQIK4ZJBeJX",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 292.82,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-02-17T15:53:04.701Z",
+      "nume": "Utilizator Test",
+      "email": "test397@example.com"
+    },
+    {
+      "id": "mxeQHUfwFpaW",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 333.18,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-19T13:05:27.987Z",
+      "nume": "Utilizator Test",
+      "email": "test398@example.com"
+    },
+    {
+      "id": "6gGtSVjDZrDQ",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 352.93,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-09-19T20:28:25.266Z",
+      "nume": "Utilizator Test",
+      "email": "test399@example.com"
+    },
+    {
+      "id": "HKzC3pCKfnx-",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 572.41,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-04-15T22:36:24.056Z",
+      "nume": "Utilizator Test",
+      "email": "test400@example.com"
+    },
+    {
+      "id": "aXM4tohu1RA4",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 487.55,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-08-29T14:13:55.846Z",
+      "nume": "Utilizator Test",
+      "email": "test401@example.com"
+    },
+    {
+      "id": "epne2zOBKDr1",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 870.4,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-03-03T08:49:46.868Z",
+      "nume": "Utilizator Test",
+      "email": "test402@example.com"
+    },
+    {
+      "id": "-A50b7FQJCqy",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 140.89,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-29T08:44:52.218Z",
+      "nume": "Utilizator Test",
+      "email": "test403@example.com"
+    },
+    {
+      "id": "X7_Xm21-lwaw",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 149.41,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-15T09:17:39.834Z",
+      "nume": "Utilizator Test",
+      "email": "test404@example.com"
+    },
+    {
+      "id": "trZZe1sFFPrx",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1370.08,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-07T04:01:34.406Z",
+      "nume": "Utilizator Test",
+      "email": "test405@example.com"
+    },
+    {
+      "id": "Ci4yRCa5Zpkr",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 453.19,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-16T06:36:16.501Z",
+      "nume": "Utilizator Test",
+      "email": "test406@example.com"
+    },
+    {
+      "id": "RQINS--CyyiF",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 384.25,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-02-08T02:35:26.427Z",
+      "nume": "Utilizator Test",
+      "email": "test407@example.com"
+    },
+    {
+      "id": "vUYDe4HyTuPK",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 391.84,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-08T02:44:36.912Z",
+      "nume": "Utilizator Test",
+      "email": "test408@example.com"
+    },
+    {
+      "id": "vpnJm_UItA4k",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 222.1,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-27T20:20:57.070Z",
+      "nume": "Utilizator Test",
+      "email": "test409@example.com"
+    },
+    {
+      "id": "nr2f9OpOZe9-",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 486.3,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-06-20T01:42:45.675Z",
+      "nume": "Utilizator Test",
+      "email": "test410@example.com"
+    },
+    {
+      "id": "G96IkXb_ATCq",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 440.61,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-02-05T05:23:21.814Z",
+      "nume": "Utilizator Test",
+      "email": "test411@example.com"
+    },
+    {
+      "id": "q6yiXbJ3n_np",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 360.87,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-06-21T04:45:23.272Z",
+      "nume": "Utilizator Test",
+      "email": "test412@example.com"
+    },
+    {
+      "id": "zQ2aCZU6TcVY",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 249.77,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-25T07:43:40.665Z",
+      "nume": "Utilizator Test",
+      "email": "test413@example.com"
+    },
+    {
+      "id": "2bkRQ9LINghU",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 298.64,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-03-22T12:04:54.193Z",
+      "nume": "Utilizator Test",
+      "email": "test414@example.com"
+    },
+    {
+      "id": "qp0AMS4_Ulzu",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 498.91,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-26T11:50:31.390Z",
+      "nume": "Utilizator Test",
+      "email": "test415@example.com"
+    },
+    {
+      "id": "3JiiOq6WgCUe",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 422.05,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-12-07T00:02:45.816Z",
+      "nume": "Utilizator Test",
+      "email": "test416@example.com"
+    },
+    {
+      "id": "TUmHvBcl0mdG",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 64.72,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-10-29T23:59:49.766Z",
+      "nume": "Utilizator Test",
+      "email": "test417@example.com"
+    },
+    {
+      "id": "atoIMVfK-CdL",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 802.25,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-01-22T05:23:20.581Z",
+      "nume": "Utilizator Test",
+      "email": "test418@example.com"
+    },
+    {
+      "id": "utfXpZK_Xd71",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 67.12,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-01-09T11:04:21.398Z",
+      "nume": "Utilizator Test",
+      "email": "test419@example.com"
+    },
+    {
+      "id": "LhkzbcnhUsvQ",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1136.31,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-02-15T12:33:47.504Z",
+      "nume": "Utilizator Test",
+      "email": "test420@example.com"
+    },
+    {
+      "id": "FUMJkFtxoszp",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 188.71,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-03T12:16:52.852Z",
+      "nume": "Utilizator Test",
+      "email": "test421@example.com"
+    },
+    {
+      "id": "a_Qxo5jtJoE-",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 294.75,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-04-29T16:48:26.595Z",
+      "nume": "Utilizator Test",
+      "email": "test422@example.com"
+    },
+    {
+      "id": "jX_tYbxnZ49_",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 306.23,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-04-14T15:56:57.678Z",
+      "nume": "Utilizator Test",
+      "email": "test423@example.com"
+    },
+    {
+      "id": "4cgjJOitFc19",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 56.52,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-30T00:53:16.858Z",
+      "nume": "Utilizator Test",
+      "email": "test424@example.com"
+    },
+    {
+      "id": "2WVl65SgLLVU",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 138.68,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-02-22T12:27:08.784Z",
+      "nume": "Utilizator Test",
+      "email": "test425@example.com"
+    },
+    {
+      "id": "j2gdg7Z_1iLS",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 929.3,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-13T21:23:36.983Z",
+      "nume": "Utilizator Test",
+      "email": "test426@example.com"
+    },
+    {
+      "id": "uKyDLFcYAYt-",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 390.39,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-07-01T05:04:05.732Z",
+      "nume": "Utilizator Test",
+      "email": "test427@example.com"
+    },
+    {
+      "id": "ZDe2lz8c5FIz",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 191.58,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-29T22:53:32.573Z",
+      "nume": "Utilizator Test",
+      "email": "test428@example.com"
+    },
+    {
+      "id": "iEZXd2y1MGZk",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 460.14,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-07-10T18:20:58.164Z",
+      "nume": "Utilizator Test",
+      "email": "test429@example.com"
+    },
+    {
+      "id": "27mVPZfp9ToW",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 289.73,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-28T14:41:23.040Z",
+      "nume": "Utilizator Test",
+      "email": "test430@example.com"
+    },
+    {
+      "id": "ZfSOLhi2rekE",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 2330.83,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-03T22:02:15.518Z",
+      "nume": "Utilizator Test",
+      "email": "test431@example.com"
+    },
+    {
+      "id": "QcUbAPit3GBo",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 757.12,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-09-26T06:16:11.529Z",
+      "nume": "Utilizator Test",
+      "email": "test432@example.com"
+    },
+    {
+      "id": "u_4SsDtzJHOj",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 305.18,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-11T06:03:59.248Z",
+      "nume": "Utilizator Test",
+      "email": "test433@example.com"
+    },
+    {
+      "id": "bclQfkAzkI2N",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1142.64,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-28T02:24:58.155Z",
+      "nume": "Utilizator Test",
+      "email": "test434@example.com"
+    },
+    {
+      "id": "bvEepOO4OvVM",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 227.96,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-30T10:10:23.259Z",
+      "nume": "Utilizator Test",
+      "email": "test435@example.com"
+    },
+    {
+      "id": "sEZKCbn9QzNS",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 477.43,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-06T05:15:29.946Z",
+      "nume": "Utilizator Test",
+      "email": "test436@example.com"
+    },
+    {
+      "id": "1Zwqh8vUVDwF",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 116.64,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-10-12T12:08:20.032Z",
+      "nume": "Utilizator Test",
+      "email": "test437@example.com"
+    },
+    {
+      "id": "8gTFknvKUiFB",
+      "tip_plata": "impozit_auto",
+      "suma": 1433.06,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-17T19:46:55.716Z",
+      "nume": "Utilizator Test",
+      "email": "test438@example.com"
+    },
+    {
+      "id": "CALnLtxv1bI2",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1430.05,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-04-15T12:13:39.037Z",
+      "nume": "Utilizator Test",
+      "email": "test439@example.com"
+    },
+    {
+      "id": "WawMGnnAd2rg",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 809.23,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-12-18T02:43:08.217Z",
+      "nume": "Utilizator Test",
+      "email": "test440@example.com"
+    },
+    {
+      "id": "dbdhyS0XhQRb",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 913.45,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-04-01T11:46:38.378Z",
+      "nume": "Utilizator Test",
+      "email": "test441@example.com"
+    },
+    {
+      "id": "bNSCnYf8qFJN",
+      "tip_plata": "impozit_auto",
+      "suma": 1585.37,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-30T20:35:44.481Z",
+      "nume": "Utilizator Test",
+      "email": "test442@example.com"
+    },
+    {
+      "id": "xsortNfQRmJs",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 496.01,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-06-20T15:30:32.590Z",
+      "nume": "Utilizator Test",
+      "email": "test443@example.com"
+    },
+    {
+      "id": "-FxzX7BmoOoh",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 913.78,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-12-06T19:17:31.507Z",
+      "nume": "Utilizator Test",
+      "email": "test444@example.com"
+    },
+    {
+      "id": "vV4mPbmRnlwk",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 597.24,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-08-30T08:12:25.469Z",
+      "nume": "Utilizator Test",
+      "email": "test445@example.com"
+    },
+    {
+      "id": "SxA9ZdhM4xS-",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 899.37,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-01-16T04:45:49.920Z",
+      "nume": "Utilizator Test",
+      "email": "test446@example.com"
+    },
+    {
+      "id": "1Z4BQbqtCzFl",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1452.21,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-01-14T07:39:36.787Z",
+      "nume": "Utilizator Test",
+      "email": "test447@example.com"
+    },
+    {
+      "id": "TVbD_mqBJ6ig",
+      "tip_plata": "impozit_auto",
+      "suma": 58.69,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-16T17:27:10.105Z",
+      "nume": "Utilizator Test",
+      "email": "test448@example.com"
+    },
+    {
+      "id": "EmB9NLsspfWP",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 87.42,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-09-14T17:45:58.995Z",
+      "nume": "Utilizator Test",
+      "email": "test449@example.com"
+    },
+    {
+      "id": "p795efINis34",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 336.4,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-06-27T15:58:22.005Z",
+      "nume": "Utilizator Test",
+      "email": "test450@example.com"
+    },
+    {
+      "id": "cvlod8HlJ9HI",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 548.91,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-04-13T23:36:19.239Z",
+      "nume": "Utilizator Test",
+      "email": "test451@example.com"
+    },
+    {
+      "id": "4CtTKYrooNzf",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 127.45,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-20T19:00:15.813Z",
+      "nume": "Utilizator Test",
+      "email": "test452@example.com"
+    },
+    {
+      "id": "CG17qqfH_LY9",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 192.79,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-02-04T05:13:58.243Z",
+      "nume": "Utilizator Test",
+      "email": "test453@example.com"
+    },
+    {
+      "id": "wIJpNJo8WHP1",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 749.95,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-10T20:18:37.769Z",
+      "nume": "Utilizator Test",
+      "email": "test454@example.com"
+    },
+    {
+      "id": "1juroJMEuWtK",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1491.27,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-04-13T17:39:27.566Z",
+      "nume": "Utilizator Test",
+      "email": "test455@example.com"
+    },
+    {
+      "id": "3yby2-AeHB38",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1030.88,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-01-10T01:38:50.284Z",
+      "nume": "Utilizator Test",
+      "email": "test456@example.com"
+    },
+    {
+      "id": "PLBOQn6xgLQE",
+      "tip_plata": "impozit_pe_teren",
+      "suma": 402.02,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-13T00:51:22.153Z",
+      "nume": "Utilizator Test",
+      "email": "test457@example.com"
+    },
+    {
+      "id": "KRxgU16X4avR",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 221.61,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-06-19T04:20:24.614Z",
+      "nume": "Utilizator Test",
+      "email": "test458@example.com"
+    },
+    {
+      "id": "T3pe-a2d4sPD",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 137.11,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-04-16T01:44:08.514Z",
+      "nume": "Utilizator Test",
+      "email": "test459@example.com"
+    },
+    {
+      "id": "YIHsDO2K-cL1",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 190.77,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-01T07:45:17.225Z",
+      "nume": "Utilizator Test",
+      "email": "test460@example.com"
+    },
+    {
+      "id": "F0-1226eFyTb",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 147.72,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-02-21T01:52:03.861Z",
+      "nume": "Utilizator Test",
+      "email": "test461@example.com"
+    },
+    {
+      "id": "3UOR0lF99sft",
+      "tip_plata": "impozit_auto",
+      "suma": 1240.16,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-06T19:42:06.633Z",
+      "nume": "Utilizator Test",
+      "email": "test462@example.com"
+    },
+    {
+      "id": "iTUg0Ik7OsPr",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 120.91,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-09-30T23:33:06.294Z",
+      "nume": "Utilizator Test",
+      "email": "test463@example.com"
+    },
+    {
+      "id": "h6o-X9SFR3n8",
+      "tip_plata": "impozit_auto",
+      "suma": 355.12,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-17T00:08:31.258Z",
+      "nume": "Utilizator Test",
+      "email": "test464@example.com"
+    },
+    {
+      "id": "-cM1JNz2FeJa",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 136.05,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-05-15T22:37:38.802Z",
+      "nume": "Utilizator Test",
+      "email": "test465@example.com"
+    },
+    {
+      "id": "GOUDnx-6KdKy",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 769.7,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-23T05:39:52.368Z",
+      "nume": "Utilizator Test",
+      "email": "test466@example.com"
+    },
+    {
+      "id": "Fxxw-0_qHiSc",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 415.68,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-02-04T20:47:41.642Z",
+      "nume": "Utilizator Test",
+      "email": "test467@example.com"
+    },
+    {
+      "id": "JrMq7axnkfAn",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 149.23,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-07-24T18:01:40.619Z",
+      "nume": "Utilizator Test",
+      "email": "test468@example.com"
+    },
+    {
+      "id": "WrGOEkkGjR2V",
+      "tip_plata": "impozit_auto",
+      "suma": 1829.39,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-10-21T22:21:45.345Z",
+      "nume": "Utilizator Test",
+      "email": "test469@example.com"
+    },
+    {
+      "id": "BOz-nvUJQ0W2",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 653.85,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-26T03:59:23.052Z",
+      "nume": "Utilizator Test",
+      "email": "test470@example.com"
+    },
+    {
+      "id": "uZ7A6b8YAqSP",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 427.28,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-12-01T08:04:38.841Z",
+      "nume": "Utilizator Test",
+      "email": "test471@example.com"
+    },
+    {
+      "id": "4wL8XumLz-1O",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 494.82,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-12-22T21:37:11.628Z",
+      "nume": "Utilizator Test",
+      "email": "test472@example.com"
+    },
+    {
+      "id": "1WfAEPJu8TNL",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 206.23,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-03-10T05:51:28.329Z",
+      "nume": "Utilizator Test",
+      "email": "test473@example.com"
+    },
+    {
+      "id": "Sfi7CBkvffeg",
+      "tip_plata": "impozit_auto",
+      "suma": 343.11,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-02-12T09:21:45.225Z",
+      "nume": "Utilizator Test",
+      "email": "test474@example.com"
+    },
+    {
+      "id": "zXG0zdG5_eAc",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 898.7,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-04-23T15:00:44.822Z",
+      "nume": "Utilizator Test",
+      "email": "test475@example.com"
+    },
+    {
+      "id": "JY20kZ7_gwvk",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 932.49,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-10-22T14:37:06.317Z",
+      "nume": "Utilizator Test",
+      "email": "test476@example.com"
+    },
+    {
+      "id": "tBCOVFe28bsI",
+      "tip_plata": "impozit_auto",
+      "suma": 1842.33,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-12-16T20:00:45.673Z",
+      "nume": "Utilizator Test",
+      "email": "test477@example.com"
+    },
+    {
+      "id": "cBkISJPcO8uW",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 507.18,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-28T03:44:37.791Z",
+      "nume": "Utilizator Test",
+      "email": "test478@example.com"
+    },
+    {
+      "id": "rkUqYPNGYZzi",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 124.79,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-05-08T07:59:31.361Z",
+      "nume": "Utilizator Test",
+      "email": "test479@example.com"
+    },
+    {
+      "id": "zFcOs3P1OSQF",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 747.15,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-06-13T19:10:22.940Z",
+      "nume": "Utilizator Test",
+      "email": "test480@example.com"
+    },
+    {
+      "id": "J_CMlA5nIpH3",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 497.48,
+      "tipPersoana": "juridica",
+      "anFiscal": 2025,
+      "data_platii": "2025-09-29T02:29:13.205Z",
+      "nume": "Utilizator Test",
+      "email": "test481@example.com"
+    },
+    {
+      "id": "i_5yh5uc5zXZ",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 386.7,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-08-04T01:04:45.405Z",
+      "nume": "Utilizator Test",
+      "email": "test482@example.com"
+    },
+    {
+      "id": "et_9kOyvlUIx",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 689.74,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-01-09T16:33:56.666Z",
+      "nume": "Utilizator Test",
+      "email": "test483@example.com"
+    },
+    {
+      "id": "mt6JF-p7qv_Q",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 67.27,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-04-27T01:27:16.377Z",
+      "nume": "Utilizator Test",
+      "email": "test484@example.com"
+    },
+    {
+      "id": "Sb9EPSHmLzmF",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 291.07,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-10-29T00:02:13.402Z",
+      "nume": "Utilizator Test",
+      "email": "test485@example.com"
+    },
+    {
+      "id": "Z0EvaknSFYcw",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 430.52,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-12-10T02:56:13.464Z",
+      "nume": "Utilizator Test",
+      "email": "test486@example.com"
+    },
+    {
+      "id": "WsrS4TtiGx_b",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 422.81,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-03-13T12:43:29.254Z",
+      "nume": "Utilizator Test",
+      "email": "test487@example.com"
+    },
+    {
+      "id": "w3WwUiAzJlCS",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1248.03,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-19T21:02:02.096Z",
+      "nume": "Utilizator Test",
+      "email": "test488@example.com"
+    },
+    {
+      "id": "jVrc5LCe1oDN",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 1004.02,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-11-22T09:31:01.452Z",
+      "nume": "Utilizator Test",
+      "email": "test489@example.com"
+    },
+    {
+      "id": "_GQ0UtLY6pAn",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 294.32,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-08-31T17:33:08.277Z",
+      "nume": "Utilizator Test",
+      "email": "test490@example.com"
+    },
+    {
+      "id": "29xhdYdITmQX",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 958.46,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-07-26T04:18:08.341Z",
+      "nume": "Utilizator Test",
+      "email": "test491@example.com"
+    },
+    {
+      "id": "tht3dXj9o-O9",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 802.56,
+      "tipPersoana": "fizica",
+      "anFiscal": 2025,
+      "data_platii": "2025-11-22T17:54:17.901Z",
+      "nume": "Utilizator Test",
+      "email": "test492@example.com"
+    },
+    {
+      "id": "qBP4bomPUQVL",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 473.6,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-30T10:03:47.621Z",
+      "nume": "Utilizator Test",
+      "email": "test493@example.com"
+    },
+    {
+      "id": "SzwFVMzaaQKc",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 474.51,
+      "tipPersoana": "fizica",
+      "anFiscal": 2023,
+      "data_platii": "2023-11-06T03:53:14.422Z",
+      "nume": "Utilizator Test",
+      "email": "test494@example.com"
+    },
+    {
+      "id": "NCMb3Famp_km",
+      "tip_plata": "impozit_pe_cladire",
+      "suma": 399.35,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-08-12T11:02:56.117Z",
+      "nume": "Utilizator Test",
+      "email": "test495@example.com"
+    },
+    {
+      "id": "IE6iE1fbOk4n",
+      "tip_plata": "amenzi_circulatie",
+      "suma": 71.55,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-01-05T10:14:52.410Z",
+      "nume": "Utilizator Test",
+      "email": "test496@example.com"
+    },
+    {
+      "id": "I8xXnOMvi4v9",
+      "tip_plata": "taxa_loc_parcare",
+      "suma": 147.3,
+      "tipPersoana": "juridica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-25T05:03:12.007Z",
+      "nume": "Utilizator Test",
+      "email": "test497@example.com"
+    },
+    {
+      "id": "HyRVvEdaBzT6",
+      "tip_plata": "taxa_salubrizare",
+      "suma": 277.7,
+      "tipPersoana": "juridica",
+      "anFiscal": 2023,
+      "data_platii": "2023-09-30T03:31:01.417Z",
+      "nume": "Utilizator Test",
+      "email": "test498@example.com"
+    },
+    {
+      "id": "EA84JwFuS44A",
+      "tip_plata": "impozit_auto",
+      "suma": 2451.62,
+      "tipPersoana": "fizica",
+      "anFiscal": 2024,
+      "data_platii": "2024-05-12T23:09:00.111Z",
+      "nume": "Utilizator Test",
+      "email": "test499@example.com"
+    }
+  ]
+}

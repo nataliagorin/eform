@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raport de Plăți</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .hidden { display: none; }
+    </style>
+</head>
+<body class="bg-gray-100 p-8">
+    <div id="loadingState" class="text-center">
+        <p class="text-lg text-gray-600">Se încarcă raportul...</p>
+    </div>
+
+    <div id="errorState" class="hidden text-center p-4 bg-red-100 border border-red-400 text-red-700 rounded">
+        <p id="errorMessage">A apărut o eroare.</p>
+    </div>
+
+    <div id="dataContainer" class="hidden max-w-4xl mx-auto bg-white p-6 rounded-lg shadow-md">
+        <h1 class="text-3xl font-bold text-gray-800 border-b pb-2 mb-6">Raport de Plăți</h1>
+        
+        <div class="bg-blue-50 p-4 rounded-lg mb-6">
+            <p class="text-gray-700">Număr total de plăți: <strong id="totalPayments"></strong></p>
+            <p class="text-gray-700">Sumă totală plătită: <strong id="totalAmount"></strong></p>
+        </div>
+
+        <div class="text-center my-8">
+            <h2 class="text-2xl font-semibold text-gray-700 mb-4">Graficul sumelor plătite</h2>
+            <p id="mainChartConclusion" class="text-gray-600 italic mb-4"></p>
+            <canvas id="mainChartCanvas"></canvas>
+        </div>
+
+        <!-- Secțiune nouă pentru analize specifice -->
+        <div class="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Analiza 1: După an -->
+            <div class="bg-gray-50 p-6 rounded-lg flex flex-col items-center text-center">
+                <h3 class="text-xl font-semibold text-gray-700 mb-2">Analiză temporală</h3>
+                <p class="text-gray-600">Plățile efectuate înainte de anul 2024 reprezintă <strong id="percentageByYear" class="text-blue-600"></strong> din total.</p>
+                <p id="yearChartConclusion" class="text-gray-600 italic mt-2"></p>
+                <div class="relative h-72 w-72 mt-4"><canvas id="yearChartCanvas"></canvas></div>
+            </div>
+            <!-- Analiza 2: După sumă -->
+            <div class="bg-gray-50 p-6 rounded-lg flex flex-col items-center text-center">
+                <h3 class="text-xl font-semibold text-gray-700 mb-2">Analiză după valoare</h3>
+                <p class="text-gray-600">Distribuția plăților în funcție de suma achitată este prezentată în graficul de mai jos.</p>
+                <p id="amountChartConclusion" class="text-gray-600 italic mt-2"></p>
+                <div class="relative h-72 w-full mt-4"><canvas id="amountChartCanvas"></canvas></div>
+            </div>
+            <!-- Analiza 3: Distribuție plăți -->
+            <div class="bg-gray-50 p-6 rounded-lg flex flex-col items-center text-center">
+                <h3 class="text-xl font-semibold text-gray-700 mb-2">Distribuție plăți pe tip</h3>
+                <p id="doughnutChartConclusion" class="text-gray-600 italic mt-2"></p>
+                <div class="relative h-72 w-72 mt-4"><canvas id="doughnutChartCanvas"></canvas></div>
+            </div>
+            <!-- Analiza 4: Evoluție lunară -->
+            <div class="bg-gray-50 p-6 rounded-lg flex flex-col items-center text-center">
+                <h3 class="text-xl font-semibold text-gray-700 mb-2">Evoluție încasări</h3>
+                <p id="lineChartConclusion" class="text-gray-600 italic mt-2"></p>
+                <div class="relative h-72 w-full mt-4"><canvas id="lineChartCanvas"></canvas></div>
+            </div>
+            <!-- Analiza 5: După tip de persoană -->
+            <div class="bg-gray-50 p-6 rounded-lg flex flex-col items-center text-center">
+                <h3 class="text-xl font-semibold text-gray-700 mb-2">Distribuția plăților după tipul de persoană</h3>
+                <p id="personTypeChartConclusion" class="text-gray-600 italic mt-2"></p>
+                <div class="relative h-72 w-72 mt-4"><canvas id="personTypeChartCanvas"></canvas></div>
+            </div>
+            <!-- Analiza 6: Încasări pe an fiscal -->
+            <div class="bg-gray-50 p-6 rounded-lg flex flex-col items-center text-center">
+                <h3 class="text-xl font-semibold text-gray-700 mb-2">Total încasări pe an fiscal</h3>
+                <p id="fiscalYearChartConclusion" class="text-gray-600 italic mt-2"></p>
+                <div class="relative h-72 w-full mt-4"><canvas id="fiscalYearChartCanvas"></canvas></div>
+            </div>
+        </div>
+
+        <div>
+            <h2 class="text-2xl font-semibold text-gray-700 mb-4">Detalii pe tipuri de taxe</h2>
+            <table class="min-w-full bg-white border">
+                <thead class="bg-gray-800 text-white">
+                    <tr>
+                        <th class="py-2 px-4">Tip Plată</th>
+                        <th class="py-2 px-4 text-right">Număr Plăți</th>
+                        <th class="py-2 px-4 text-right">Sumă Totală (lei)</th>
+                    </tr>
+                </thead>
+                <tbody id="detailsTableBody">
+                    <!-- Rândurile tabelului vor fi inserate aici de JavaScript -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const loadingState = document.getElementById('loadingState');
+            const errorState = document.getElementById('errorState');
+            const errorMessage = document.getElementById('errorMessage');
+            const dataContainer = document.getElementById('dataContainer');
+
+            function formatTipPlata(tip) {
+                if (!tip) return 'N/A';
+                return tip
+                    .replace(/_/g, ' ') // Înlocuiește _ cu spațiu
+                    .replace(/\b\w/g, char => char.toUpperCase()); // Prima literă a fiecărui cuvânt mare
+            }
+
+            try {
+                // 1. Fetch data from the backend
+                const response = await fetch('http://localhost:3000/api/formular/report');
+                if (!response.ok) {
+                    throw new Error(`Eroare de la server: ${response.statusText}`);
+                }
+                const data = await response.json();
+
+                // 2. Populate summary
+                document.getElementById('totalPayments').textContent = data.summary.totalPayments;
+                document.getElementById('totalAmount').textContent = `${data.summary.totalAmount.toLocaleString('ro-RO', { minimumFractionDigits: 2 })} lei`;
+
+                // 3. Set chart image source
+                const mainChart = new Chart(document.getElementById('mainChartCanvas'), data.charts.main);
+
+                // 3.1 Populate new analysis sections
+                const platiInainteDe2024 = data.charts.byYear.data.datasets[0].data[0];
+                const totalPlati = data.summary.totalPayments;
+                const procentaj = totalPlati > 0 ? ((platiInainteDe2024 / totalPlati) * 100).toFixed(2) : 0;
+                document.getElementById('percentageByYear').textContent = `${procentaj} %`;
+                
+                const yearChart = new Chart(document.getElementById('yearChartCanvas'), data.charts.byYear);
+                const amountChart = new Chart(document.getElementById('amountChartCanvas'), data.charts.byAmount);
+                const doughnutChart = new Chart(document.getElementById('doughnutChartCanvas'), data.charts.doughnut);
+                const lineChart = new Chart(document.getElementById('lineChartCanvas'), data.charts.line);
+                // Liniile lipsă pentru a desena noile grafice
+                const personTypeChart = new Chart(document.getElementById('personTypeChartCanvas'), data.charts.personType);
+                const fiscalYearChart = new Chart(document.getElementById('fiscalYearChartCanvas'), data.charts.fiscalYear);
+
+                // 4. Generate and display conclusions
+                function getConclusion(chartData, type) {
+                    // Caz special pentru concluzia pe an, care nu folosește direct datele graficului
+                    if (type === 'year') {
+                        return procentaj > 50 ? `Concluzie: Majoritatea plăților (${procentaj}%) provin din anii anteriori, sugerând o bună colectare a datoriilor restante.` : `Concluzie: Un procent semnificativ de ${(100 - procentaj).toFixed(2)}% din plăți sunt pentru anul curent sau viitor.`;
+                    }
+
+                    const { labels, datasets } = chartData.data;
+                    const values = datasets[0].data;
+                    const maxValue = Math.max(...values);
+                    const maxIndex = values.indexOf(maxValue);
+                    const maxLabel = labels[maxIndex];
+
+                    switch(type) {
+                        case 'main':
+                            return `Concluzie: ${maxLabel} generează cele mai mari încasări, contribuind semnificativ la buget.`;
+                        case 'amount':
+                            return `Concluzie: Majoritatea plăților (${maxValue}) se încadrează în categoria de valoare "${maxLabel}", indicând o frecvență ridicată a tranzacțiilor de valoare redusă.`;
+                        case 'doughnut':
+                            return `Concluzie: Cel mai frecvent tip de plată este "${maxLabel}", cu un total de ${maxValue} tranzacții înregistrate.`;
+                        case 'line':
+                            const peakValue = maxValue.toLocaleString('ro-RO', { minimumFractionDigits: 2 });
+                            return `Concluzie: Se observă un vârf al încasărilor în luna ${maxLabel}, atingând o valoare de ${peakValue} lei, posibil datorită termenelor fiscale.`;
+                        case 'personType':
+                            const totalPersonPayments = values.reduce((sum, val) => sum + val, 0);
+                            const percentage = (maxValue / totalPersonPayments * 100).toFixed(2);
+                            return `Concluzie: Majoritatea plăților (${percentage}%) sunt efectuate de ${maxLabel.toLowerCase()}, indicând o preponderență a acestui tip de plătitor.`;
+                        case 'fiscalYear':
+                            const maxYearAmount = maxValue.toLocaleString('ro-RO', { minimumFractionDigits: 2 });
+                            return `Concluzie: Anul fiscal ${maxLabel} a înregistrat cele mai mari încasări, cu un total de ${maxYearAmount} lei.`;
+
+                    }
+                }
+
+                document.getElementById('mainChartConclusion').textContent = getConclusion(data.charts.main, 'main');
+                document.getElementById('yearChartConclusion').textContent = getConclusion(data.charts.byYear, 'year');
+                document.getElementById('amountChartConclusion').textContent = getConclusion(data.charts.byAmount, 'amount');
+                document.getElementById('doughnutChartConclusion').textContent = getConclusion(data.charts.doughnut, 'doughnut');
+                document.getElementById('lineChartConclusion').textContent = getConclusion(data.charts.line, 'line');
+                document.getElementById('personTypeChartConclusion').textContent = getConclusion(data.charts.personType, 'personType');
+                document.getElementById('fiscalYearChartConclusion').textContent = getConclusion(data.charts.fiscalYear, 'fiscalYear');
+
+                // 5. Populate details table
+                const tableBody = document.getElementById('detailsTableBody');
+                tableBody.innerHTML = ''; // Clear any existing content
+                if (data.details.length === 0) {
+                    tableBody.innerHTML = '<tr><td colspan="3" class="text-center p-4">Nu există date de afișat.</td></tr>';
+                } else {
+                    data.details.forEach(row => {
+                        const tr = document.createElement('tr');
+                        tr.className = 'border-b hover:bg-gray-50';
+                        tr.innerHTML = `
+                            <td class="py-2 px-4">${formatTipPlata(row.tip_plata)}</td>
+                            <td class="py-2 px-4 text-right">${row.numar_plati}</td>
+                            <td class="py-2 px-4 text-right">${row.suma_totala.toLocaleString('ro-RO', { minimumFractionDigits: 2 })}</td>
+                        `;
+                        tableBody.appendChild(tr);
+                    });
+                }
+
+                // 6. Show data and hide loading indicator
+                loadingState.classList.add('hidden');
+                dataContainer.classList.remove('hidden');
+            } catch (error) {
+                console.error('Failed to load report data:', error);
+                errorMessage.textContent = `A apărut o eroare la încărcarea raportului: ${error.message}`;
+                loadingState.classList.add('hidden');
+                errorState.classList.remove('hidden');
+            }
+        });
+    </script>
+</body>
+
+</html>

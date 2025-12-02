@@ -2,25 +2,25 @@
 <formular>
   <tipPersoana>fizica</tipPersoana>
   <detaliiPlata>
-    <tipPlata>impozit_teren</tipPlata>
+    <tipPlata>taxa_salubrizare</tipPlata>
     <anFiscal>2025</anFiscal>
-    <suma>123.00</suma>
-    <tva>0.00</tva>
-    <total>123.00</total>
+    <suma>2134.00</suma>
+    <tva>21.00</tva>
+    <total>2582.14</total>
   </detaliiPlata>
   <contact>
-    <email>dadsadasd@gmail.com</email>
-    <telefon>0788992200</telefon>
-    <adresa>aaaaaa</adresa>
+    <email>xxxxxx@yahoo.com</email>
+    <telefon>0744987633</telefon>
+    <adresa>aaaaaaaa</adresa>
   </contact>
   <beneficiar>
-    <nume>Beneficiar</nume>
-    <cui>6859662</cui>
-    <iban>RO78RZBR4894136372245285</iban>
+    <nume>Beneficiar1</nume>
+    <cui>68596621</cui>
+    <iban>RO56ZZZZ7045006XXX000321</iban>
   </beneficiar>
   <persoanaFizica>
-    <iban>RO92RZBR4673954638754589</iban>
-    <nume>ANA MARIA</nume>
+    <iban>RO49BBBB1B31007593840000</iban>
+    <nume>xxxxx</nume>
     <cnp>2810322090612</cnp>
   </persoanaFizica>
 </formular>

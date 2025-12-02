@@ -26,6 +26,12 @@ app.get('/', (req, res) => {
   res.sendFile(path.join(__dirname, '..', 'frontend', 'index.html'));
 });
 
+// Serve the report page
+app.get('/report-page', (req, res) => {
+  // This sends the HTML file that contains the JavaScript to fetch and display the report data.
+  res.sendFile(path.join(__dirname, 'report_template.html'));
+});
+
 // Test endpoint
 app.get('/test', (req, res) => {
   res.send('Server Backend Formular Electronic funcționează!');
